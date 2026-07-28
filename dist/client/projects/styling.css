@@ -67,6 +67,9 @@
 
 .stack-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 35px 0 0; padding: 0; list-style: none; }
 .stack-list li { padding: 10px 12px; border: 1px solid var(--line-strong); font-family: var(--mono); font-size: .66rem; text-transform: uppercase; letter-spacing: .05em; }
+.case-feature-image { margin: 45px 0 0; overflow: hidden; border: 1px solid var(--line-strong); background: var(--ink); }
+.case-feature-image img { display: block; width: 100%; height: auto; }
+.case-feature-image figcaption { padding: 11px 14px; border-top: 1px solid rgba(244,242,235,.18); color: rgba(244,242,235,.68); background: var(--ink); font-family: var(--mono); font-size: .58rem; letter-spacing: .07em; text-transform: uppercase; }
 .screen-pair { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(22px, 4vw, 48px); margin-top: 45px; padding: clamp(30px, 5vw, 58px); overflow: hidden; background: linear-gradient(135deg, #cbd7eb, var(--signal-light)); border: 1px solid var(--line-strong); }
 .screen-pair figure { position: relative; margin: 0; max-height: 600px; overflow: hidden; background: #f2f4f7; border: 5px solid var(--ink); border-radius: 30px; box-shadow: 0 22px 45px rgba(29,36,33,.2); }
 .screen-pair figure:first-child { transform: rotate(-4deg) translateY(12px); }

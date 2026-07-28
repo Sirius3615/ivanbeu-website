@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9e7df">
+  <meta name="description" content="Cabinet Planner case study — a browser-based 2D and 3D design tool that turns cabinet layouts into workshop-ready production data.">
+  <title>Cabinet Planner — Ivan Begonja</title>
+  <link rel="stylesheet" href="/projects/styling.css">
+  <script src="/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#case-content">Skip to case study</a>
+  <header class="site-header">
+    <nav class="case-nav case-shell">
+      <a class="back-link" href="/#work">Selected work</a>
+      <a class="brand" href="/"><span class="brand-mark">IB</span><span>Ivan Begonja</span></a>
+      <a class="external-link" href="https://cabinets.ivanbegonja123.workers.dev/" target="_blank" rel="noreferrer">Open live app</a>
+    </nav>
+  </header>
+
+  <main id="case-content">
+    <header class="case-hero case-shell">
+      <div class="case-id"><span class="kicker">Case study / 01</span><span class="status">Production planning · Live</span></div>
+      <div class="case-title-grid">
+        <div class="case-title">
+          <div class="eyebrow">From cabinet concept to workshop</div>
+          <h1>Cabinet<br>Planner</h1>
+          <p class="lead">A browser-based cabinet design workspace that connects precise 2D planning, interactive 3D visualization and production-ready manufacturing data.</p>
+        </div>
+        <dl class="spec">
+          <div><dt>Scope</dt><dd>Full-stack web app, 3D editor and manufacturing logic</dd></div>
+          <div><dt>Role</dt><dd>Product design and development</dd></div>
+          <div><dt>Period</dt><dd>2026—Present</dd></div>
+          <div><dt>Status</dt><dd>Live / active development</dd></div>
+        </dl>
+      </div>
+      <div class="case-cover case-cover--natural" data-label="Cabinet Planner / Interactive 3D editor">
+        <img src="/assets/cabinet-planner/editor-3d.jpg" alt="Cabinet Planner dark-mode 3D editor showing a multi-cabinet project, view controls and production tools">
+      </div>
+    </header>
+
+    <div class="case-body case-shell">
+      <aside class="case-aside">
+        <span class="mini-label">On this page</span>
+        <ol>
+          <li><a href="#brief">The product <span>01</span></a></li>
+          <li><a href="#workspace">Design workspace <span>02</span></a></li>
+          <li><a href="#production">Production pipeline <span>03</span></a></li>
+          <li><a href="#intelligence">Smart tools <span>04</span></a></li>
+        </ol>
+      </aside>
+
+      <article class="case-content">
+        <section class="case-section" id="brief">
+          <div class="case-section-head"><span>01</span><h2>Close the gap between drawing a cabinet and building it.</h2></div>
+          <p class="lede">Cabinet design is only useful when every visual decision becomes accurate dimensions, material quantities and clear instructions for the workshop.</p>
+          <p>Cabinet Planner keeps that workflow in one browser app. A project can move from an elevation layout to an interactive Three.js scene, then into calculated parts, material totals, edge-banding requirements, costing and exportable production documents.</p>
+          <div class="role-grid">
+            <div class="role-card"><span class="mini-label">Plan</span><h3>Work precisely in 2D</h3><p>Lay out cabinets in a clean elevation view with dimensions, measuring tools and running measurements.</p></div>
+            <div class="role-card"><span class="mini-label">Inspect</span><h3>Understand the build in 3D</h3><p>Rotate, pan, zoom and snap to standard views while checking realistic proportions and materials.</p></div>
+            <div class="role-card"><span class="mini-label">Configure</span><h3>Define construction details</h3><p>Control dimensions, fronts, drawers, construction types, materials, tolerances and edge banding per cabinet.</p></div>
+            <div class="role-card"><span class="mini-label">Produce</span><h3>Export workshop data</h3><p>Generate grouped BOMs, assembly lists and full PDF manufacturing reports from the same project model.</p></div>
+          </div>
+        </section>
+
+        <section class="case-section" id="workspace">
+          <div class="case-section-head"><span>02</span><h2>One model, two ways to understand it.</h2></div>
+          <p class="lede">The editor separates dimension-focused layout from spatial inspection without making the user rebuild the project for each view.</p>
+          <p>The 2D workspace is optimized for placement and measurement. The 3D canvas uses the same cabinet definitions to render materials and proportions, with a view cube, multi-selection, cabinet visibility controls and standard camera orientations.</p>
+          <figure class="case-feature-image">
+            <img src="/assets/cabinet-planner/workspace-2d.jpg" alt="Cabinet Planner 2D workspace showing a row of cabinet elevations, global settings and measuring controls" loading="lazy">
+            <figcaption>2D elevation workspace / cabinet layout and global production settings</figcaption>
+          </figure>
+          <div class="decision-grid">
+            <div class="decision-card"><span class="mini-label">Continuity</span><h3>Fifty-state history</h3><p>Undo and redo support makes repeated dimensional and configuration work safer to explore.</p></div>
+            <div class="decision-card"><span class="mini-label">Reliability</span><h3>Conflict detection</h3><p>Automatic overlap checks flag cabinets occupying the same 3D space and clear when the geometry is corrected.</p></div>
+            <div class="decision-card"><span class="mini-label">Flexibility</span><h3>Cabinets, spacers and sheets</h3><p>Standard units sit alongside zero-thickness spacers and free-standing sheets for countertops, fillers and side panels.</p></div>
+            <div class="decision-card"><span class="mini-label">Workflow</span><h3>Cloud save and sharing</h3><p>Projects auto-save online and can be shared as independent copies for another user to continue editing.</p></div>
+          </div>
+        </section>
+
+        <section class="case-section" id="production">
+          <div class="case-section-head"><span>03</span><h2>Geometry becomes production data automatically.</h2></div>
+          <p class="lede">The project summary turns a visual layout into the quantities a cabinet maker needs: parts, sheet area, edge banding, back panels, hardware and overall dimensions.</p>
+          <figure class="case-feature-image">
+            <img src="/assets/cabinet-planner/project-summary.jpg" alt="Cabinet Planner project summary with total parts, material areas, edge-banding lengths and hardware estimates" loading="lazy">
+            <figcaption>Live project summary / calculated materials, parts, banding and hardware</figcaption>
+          </figure>
+          <div class="system-map">
+            <div class="system-map-label">Production data flow / simplified</div>
+            <div class="system-flow">
+              <div class="system-node">Cabinet model<small>Geometry + fronts</small></div>
+              <div class="system-node">Part calculation<small>Dimensions + tolerances</small></div>
+              <div class="system-node">BOM and costing<small>Materials + banding</small></div>
+              <div class="system-node">Workshop output<small>PDF + CSV</small></div>
+            </div>
+          </div>
+          <h3>Manufacturing output</h3>
+          <ul class="stack-list">
+            <li>Grouped bill of materials</li>
+            <li>Per-cabinet assembly lists</li>
+            <li>Technical drawings</li>
+            <li>Edge-banding totals</li>
+            <li>Grain direction</li>
+            <li>Machinist notes</li>
+            <li>PDF reports</li>
+            <li>CSV export</li>
+          </ul>
+        </section>
+
+        <section class="case-section" id="intelligence">
+          <div class="case-section-head"><span>04</span><h2>Automation supports judgment instead of replacing it.</h2></div>
+          <p class="lede">The smart tools accelerate repetitive setup and calculation, while every generated cabinet remains editable and every dimension can be verified before production.</p>
+          <div class="outcome-grid">
+            <div class="outcome-card"><span class="mini-label">AI layout</span><h3>Start from words or a sketch</h3><p>The assistant can interpret a description, floor plan, photo or hand-drawn sketch and propose a complete editable cabinet layout.</p></div>
+            <div class="outcome-card"><span class="mini-label">Costing</span><h3>See the project total evolve</h3><p>Live estimates combine material sheet prices with configurable cutting and edge-banding rates.</p></div>
+            <div class="outcome-card"><span class="mini-label">Routing</span><h3>Calculate gola profiles</h3><p>Horizontal and vertical routing guides use configurable L- and C-profile dimensions for handleless cabinetry.</p></div>
+            <div class="outcome-card"><span class="mini-label">Result</span><h3>A complete browser workflow</h3><p>The live product brings design, checking, costing and workshop documentation into a single focused tool.</p></div>
+          </div>
+          <h3>Explore the product</h3>
+          <p>Open the <a class="external-link" href="https://cabinets.ivanbegonja123.workers.dev/" target="_blank" rel="noreferrer">live Cabinet Planner</a> or read its <a class="external-link" href="https://cabinets.ivanbegonja123.workers.dev/docs" target="_blank" rel="noreferrer">product documentation</a>.</p>
+        </section>
+      </article>
+    </div>
+
+    <a class="next-project case-shell" href="/projects/unifesb.html"><div><span>Next project / 02</span><h2>UNIfesb</h2></div><strong>→</strong></a>
+  </main>
+  <footer class="case-footer case-shell"><span>© <span data-year></span> Ivan Begonja</span><span>3D web / Production tooling / AI</span><a href="mailto:ivan@ivanbegonja.com">Get in touch</a></footer>
+</body>
+</html>
