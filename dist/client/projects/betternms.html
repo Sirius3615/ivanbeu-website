@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9e7df">
+  <meta name="description" content="BetterNMS case study — a high-performance self-hosted network telemetry, physical DCIM and IT asset intelligence platform by Ivan Begonja.">
+  <title>BetterNMS — Ivan Begonja</title>
+  <link rel="stylesheet" href="/projects/styling.css">
+  <script src="/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#case-content">Skip to case study</a>
+  <header class="site-header">
+    <nav class="case-nav case-shell">
+      <a class="back-link" href="/#work">Selected work</a>
+      <a class="brand" href="/"><span class="brand-mark">IB</span><span>Ivan Begonja</span></a>
+      <a class="external-link" href="https://betternms.netlify.app" target="_blank" rel="noreferrer">Live project</a>
+    </nav>
+  </header>
+
+  <main id="case-content">
+    <header class="case-hero case-shell">
+      <div class="case-id">
+        <span class="kicker">Case study / 01</span>
+        <span class="status">Network telemetry &amp; DCIM · Live</span>
+      </div>
+      <div class="case-title-grid">
+        <div class="case-title">
+          <div class="eyebrow">Enterprise Telemetry &amp; Physical DCIM</div>
+          <h1>Better<br>NMS</h1>
+          <p class="lead">A self-hosted network management system, physical DCIM and IT asset intelligence platform engineered for engineers at 3 A.M.—delivering high-frequency telemetry without complex cluster dependencies.</p>
+        </div>
+        <dl class="spec">
+          <div><dt>Scope</dt><dd>Full-stack telemetry engine, DCIM, asset ledger &amp; UI</dd></div>
+          <div><dt>Role</dt><dd>Product design and full-stack development</dd></div>
+          <div><dt>Period</dt><dd>2026—Present</dd></div>
+          <div><dt>Status</dt><dd>Live / commercial platform</dd></div>
+        </dl>
+      </div>
+      <div class="case-cover case-cover--natural" data-label="BetterNMS / Console overview">
+        <img src="/assets/betternms/overview.png" alt="BetterNMS console overview showing real-time network telemetry, device inventory and status metrics">
+      </div>
+    </header>
+
+    <div class="case-body case-shell">
+      <aside class="case-aside">
+        <span class="mini-label">On this page</span>
+        <ol>
+          <li><a href="#brief">The problem <span>01</span></a></li>
+          <li><a href="#system">Architecture <span>02</span></a></li>
+          <li><a href="#dcim">DCIM &amp; Assets <span>03</span></a></li>
+          <li><a href="#operations">Operations <span>04</span></a></li>
+        </ol>
+      </aside>
+
+      <article class="case-content">
+        <section class="case-section" id="brief">
+          <div class="case-section-head"><span>01</span><h2>Network consoles should calm an engineer during an outage, not add cognitive overload.</h2></div>
+          <p class="lede">Traditional network management systems like LibreNMS, Zabbix or PRTG are capable, but their operational footprint is substantial: PHP runtimes, Python poller daemons, Redis queues, RRD flat files or heavyweight Windows VMs.</p>
+          <p>During a critical outage at 3 A.M., engineers don’t need walls of uncalibrated widgets, nested configuration tabs, or interpolated data pretending a silent link is healthy. BetterNMS was designed from scratch as a single Go binary backed by normalized PostgreSQL: honest empty states, instant optical levels, and zero cluster dependencies.</p>
+          <div class="role-grid">
+            <div class="role-card"><span class="mini-label">Clarity</span><h3>3 A.M. legibility</h3><p>High-contrast layout organized for engineers under pressure. No micro-graphs or guessing link states.</p></div>
+            <div class="role-card"><span class="mini-label">Efficiency</span><h3>Zero-queue engine</h3><p>One compiled Go binary handles SNMP/ICMP polling, topological correlation and API delivery in ~60MB RAM.</p></div>
+            <div class="role-card"><span class="mini-label">Datacenter</span><h3>Physical DCIM</h3><p>42U visual rack elevations with to-scale Field Pack PDFs and in-browser CAD/spreadsheet inspection.</p></div>
+            <div class="role-card"><span class="mini-label">Accountability</span><h3>Hardware ledger</h3><p>Tracks networked gear alongside laptops and POS machines with legal PDF handover agreements.</p></div>
+          </div>
+        </section>
+
+        <section class="case-section" id="system">
+          <div class="case-section-head"><span>02</span><h2>High-frequency telemetry powered by a single binary and partitioned PostgreSQL.</h2></div>
+          <p class="lede">BetterNMS eliminates external message brokers, time-series database daemons and client-side polling agents. Everything runs within a single statically compiled Go runtime.</p>
+          <p>The poller executes concurrent goroutines for SNMP v2c/v3 walks and ICMP sweeps without latency stalls. 64-bit <code>ifXTable</code> counters are converted in flight to throughput rate graphs (bps/pps), errors, and discards. Metrics stream directly into partitioned PostgreSQL tables with automated 3-tier rollups (5-minute raw, hourly, and daily aggregates). Standard <code>psql</code> is a first-class querying interface.</p>
+          <figure class="case-feature-image">
+            <img src="/assets/betternms/device-detail.png" alt="BetterNMS device interface and optical telemetry console" loading="lazy">
+            <figcaption>Device telemetry view / 64-bit rate counters, SFP/QSFP optical DDM diagnostics &amp; operator notes</figcaption>
+          </figure>
+          <div class="system-map">
+            <div class="system-map-label">Telemetry &amp; data pipeline / simplified</div>
+            <div class="system-flow">
+              <div class="system-node">Network estate<small>SNMP &amp; ICMP probes</small></div>
+              <div class="system-node">Go poller engine<small>Goroutines &amp; rates</small></div>
+              <div class="system-node">PostgreSQL core<small>Partitioned rollups</small></div>
+              <div class="system-node">Nuxt 3 console<small>Real-time telemetry</small></div>
+            </div>
+          </div>
+          <h3>Technology stack</h3>
+          <ul class="stack-list">
+            <li>Go (Golang)</li>
+            <li>PostgreSQL</li>
+            <li>Nuxt 3</li>
+            <li>TypeScript</li>
+            <li>SNMP v2c/v3</li>
+            <li>ICMP Telemetry</li>
+            <li>SFP Optical DDM</li>
+            <li>Canvas / SVG</li>
+            <li>Docker</li>
+            <li>Air-Gapped Appliance</li>
+          </ul>
+        </section>
+
+        <section class="case-section" id="dcim">
+          <div class="case-section-head"><span>03</span><h2>Bridging the gap between network ports and physical datacenter reality.</h2></div>
+          <p class="lede">Network topology does not live in a vacuum; it lives in racks, patches, floors, and offices. BetterNMS combines digital port metrics with physical DCIM and complete hardware custody.</p>
+          <p>Datacenter teams can manage unit-by-unit 42U rack elevations with front/rear rail mounting, cage split, structured patch cabling, and printable to-scale Field Pack PDFs for field technicians. In-browser document viewers render attached CAD drawings, fiber OTDR reports, photos, PDFs, and <code>.xlsx</code> spreadsheets directly on the cabinet page with content-addressed storage.</p>
+          <figure class="case-feature-image">
+            <img src="/assets/betternms/rack-elevation.png" alt="BetterNMS 42U rack elevation and patch lead workbench" loading="lazy">
+            <figcaption>42U physical DCIM / rack elevation, faceplate diagrams &amp; structured patch lead workbench</figcaption>
+          </figure>
+          <p>Alongside core networking gear, a full IT asset lifecycle ledger registers non-networked hardware—laptops, MacBooks, phones, POS terminals, and barcode scanners. It tracks custody, EUR financial valuation, warranty lifespans, and generates executive Legal Handover Agreement PDFs with dual signature lines and accessories checklists.</p>
+          <figure class="case-feature-image">
+            <img src="/assets/betternms/inventory.png" alt="BetterNMS IT asset inventory ledger and custody tracking" loading="lazy">
+            <figcaption>IT asset lifecycle ledger / hardware inventory, custody tracking &amp; handover agreements</figcaption>
+          </figure>
+          <div class="decision-grid">
+            <div class="decision-card"><span class="mini-label">Integrity</span><h3>Honest empty states</h3><p>Panels without data say so clearly. Numbers are never guessed or interpolated during a partial outage.</p></div>
+            <div class="decision-card"><span class="mini-label">Topological</span><h3>Hop-based attribution</h3><p>Correlates cascading downstream failures back to root devices using discovered LLDP topology.</p></div>
+            <div class="decision-card"><span class="mini-label">Continuity</span><h3>Zero-gap maintenance</h3><p>Maintenance windows mute alerts without stopping metric collection, preserving trend histories.</p></div>
+            <div class="decision-card"><span class="mini-label">Security</span><h3>Content-addressed storage</h3><p>Attached spreadsheets and photos are stored securely on disk with strict MIME allowlists and zero script risk.</p></div>
+          </div>
+        </section>
+
+        <section class="case-section" id="operations">
+          <div class="case-section-head"><span>04</span><h2>Root-cause incident correlation and dedicated NOC wallboard displays.</h2></div>
+          <p class="lede">When a distribution switch drops, engineers shouldn't drown under hundreds of secondary alert notifications. BetterNMS clusters cascading alarms into a single root-cause incident.</p>
+          <p>Downstream alerts are grouped with clear topological context (e.g. <code>behind core-sw-01 (2 hops)</code>), allowing operators to acknowledge the entire outage cluster with a single click. For control rooms and 4K displays, a dedicated NOC Wallboard system offers 12 modular widgets—from dense reachability matrices to regional geographic cluster maps and optical environmental tracking.</p>
+          <figure class="case-feature-image">
+            <img src="/assets/betternms/alerts.png" alt="BetterNMS incident response queue and correlated outages" loading="lazy">
+            <figcaption>Incident response console / hop-based root cause clustering &amp; mass alert acknowledgment</figcaption>
+          </figure>
+          <div class="outcome-grid">
+            <div class="outcome-card"><span class="mini-label">Scale</span><h3>Single-node capacity</h3><p>Tested on 691+ devices, 10,200 ports, and 10,800 sensors on a single node in ~60MB RAM.</p></div>
+            <div class="outcome-card"><span class="mini-label">Sovereignty</span><h3>100% self-hosted &amp; secure</h3><p>Air-gapped deployment, 1-click LibreNMS importer, and 6-role RBAC across 10 security domains.</p></div>
+          </div>
+        </section>
+      </article>
+    </div>
+
+    <a class="next-project case-shell" href="/projects/unifesb.html">
+      <div><span>Next project / 02</span><h2>UNIfesb</h2></div><strong>→</strong>
+    </a>
+  </main>
+
+  <footer class="case-footer case-shell">
+    <span>© <span data-year></span> Ivan Begonja</span>
+    <span>Go / PostgreSQL / Network Telemetry</span>
+    <a href="mailto:ivan@ivanbegonja.com">Get in touch</a>
+  </footer>
+</body>
+</html>
