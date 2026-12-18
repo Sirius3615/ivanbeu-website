@@ -19,9 +19,9 @@
       </div>
       <div class="case-cover" data-label="UniFesb / iOS 2.0">
         <div class="app-collage" aria-label="Three angled UniFesb screens showing the week timetable, home dashboard and canteen crowd graphs">
-          <div class="app-shot app-shot--schedule"><img src="/assets/unifesb/v2-week.jpg" alt="UniFesb weekly class timetable"></div>
-          <div class="app-shot app-shot--home"><img src="/assets/unifesb/v2-home.jpg" alt="UniFesb home dashboard with the current class and a 'For you' summary"></div>
-          <div class="app-shot app-shot--canteens"><img src="/assets/unifesb/v2-menza.jpg" alt="UniFesb canteen list with hourly crowd graphs"></div>
+          <div class="app-shot app-shot--schedule"><img src="/assets/unifesb/v2-week.jpg?v=20261218" alt="UniFesb weekly class timetable"></div>
+          <div class="app-shot app-shot--home"><img src="/assets/unifesb/v2-home.jpg?v=20261218" alt="UniFesb home dashboard with the current class and a 'For you' summary"></div>
+          <div class="app-shot app-shot--canteens"><img src="/assets/unifesb/v2-menza.jpg?v=20261218" alt="UniFesb canteen list with hourly crowd graphs"></div>
         </div>
       </div>
     </header>
@@ -52,14 +52,14 @@
           <div class="case-section-head"><span>02</span><h2>What's inside, two months after launch.</h2></div>
           <p class="lede">Almost everything below ships on both iOS and Android, in Croatian, for real FESB students.</p>
           <div class="screen-strip" aria-label="UniFesb screens">
-            <figure><img src="/assets/unifesb/v2-prisutnost.jpg" alt="Attendance overview with per-course percentages" loading="lazy"><figcaption>Attendance</figcaption></figure>
-            <figure><img src="/assets/unifesb/v2-studij.jpg" alt="Studomat overview with ECTS, grade average and next exam" loading="lazy"><figcaption>Studomat</figcaption></figure>
-            <figure><img src="/assets/unifesb/v2-merlin.jpg" alt="Merlin announcements and forum notifications" loading="lazy"><figcaption>Merlin</figcaption></figure>
-            <figure><img src="/assets/unifesb/v2-zadaci.jpg" alt="Tasks and notes grouped by day and course" loading="lazy"><figcaption>Tasks &amp; notes</figcaption></figure>
-            <figure><img src="/assets/unifesb/v2-kartice.jpg" alt="Flashcard with a rendered Fourier series formula" loading="lazy"><figcaption>Flashcards</figcaption></figure>
-            <figure><img src="/assets/unifesb/v2-focus.jpg" alt="Full-screen focus timer with generative music controls" loading="lazy"><figcaption>Focus timer</figcaption></figure>
-            <figure><img src="/assets/unifesb/v2-wallet.jpg" alt="X-ica student card with balance and transactions" loading="lazy"><figcaption>X-ica wallet</figcaption></figure>
-            <figure><img src="/assets/unifesb/v2-stats.jpg" alt="Spending statistics with daily budget and subsidy forecast" loading="lazy"><figcaption>Spending stats</figcaption></figure>
+            <figure><img src="/assets/unifesb/v2-prisutnost.jpg?v=20261218" alt="Attendance overview with per-course percentages" loading="lazy"><figcaption>Attendance</figcaption></figure>
+            <figure><img src="/assets/unifesb/v2-studij.jpg?v=20261218" alt="Studomat overview with ECTS, grade average and next exam" loading="lazy"><figcaption>Studomat</figcaption></figure>
+            <figure><img src="/assets/unifesb/v2-merlin.jpg?v=20261218" alt="Merlin announcements and forum notifications" loading="lazy"><figcaption>Merlin</figcaption></figure>
+            <figure><img src="/assets/unifesb/v2-zadaci.jpg?v=20261218" alt="Tasks and notes grouped by day and course" loading="lazy"><figcaption>Tasks &amp; notes</figcaption></figure>
+            <figure><img src="/assets/unifesb/v2-kartice.jpg?v=20261218" alt="Flashcard with a rendered Fourier series formula" loading="lazy"><figcaption>Flashcards</figcaption></figure>
+            <figure><img src="/assets/unifesb/v2-focus.jpg?v=20261218" alt="Full-screen focus timer with generative music controls" loading="lazy"><figcaption>Focus timer</figcaption></figure>
+            <figure><img src="/assets/unifesb/v2-wallet.jpg?v=20261218" alt="X-ica student card with balance and transactions" loading="lazy"><figcaption>X-ica wallet</figcaption></figure>
+            <figure><img src="/assets/unifesb/v2-stats.jpg?v=20261218" alt="Spending statistics with daily budget and subsidy forecast" loading="lazy"><figcaption>Spending stats</figcaption></figure>
           </div>
           <div class="feature-list">
             <div><h3>Studomat + grade celebration</h3><p>Grades, ECTS and exam registrations scraped after AAI login; a new grade triggers a full-screen congratulation and ticks the course off.</p></div>
@@ -79,7 +79,7 @@
           <div class="case-section-head"><span>03</span><h2>Knowing when the menza is packed, before you walk there.</h2></div>
           <p class="lede">Student restaurants publish menus and a few camera feeds, but nobody tells you whether the queue is out the door. UniFesb builds that answer itself.</p>
           <p>A Cloudflare cron reads the timetables of the faculties around each restaurant (FESB, PMF, KTF and others), counts how many students leave class at each hour, adds breakfast and dorm baselines, public holidays and exam-season rules, and precomputes an hourly crowd curve per canteen. Students can tap "crowded" or "quiet"; reports are rate-limited and weighted per IP, and they reshape the live graph for everyone. Meanwhile the menu history builds per-dish statistics and predicts what is likely to be served next week.</p>
-          <div class="screen-pair"><figure><img src="/assets/unifesb/v2-menza.jpg" alt="Hourly crowd forecast graphs for two canteens with crowded and quiet buttons" loading="lazy"></figure><figure><img src="/assets/unifesb/v2-stats.jpg" alt="X-ica spending statistics with subsidy forecast" loading="lazy"></figure></div>
+          <div class="screen-pair"><figure><img src="/assets/unifesb/v2-menza.jpg?v=20261218" alt="Hourly crowd forecast graphs for two canteens with crowded and quiet buttons" loading="lazy"></figure><figure><img src="/assets/unifesb/v2-stats.jpg?v=20261218" alt="X-ica spending statistics with subsidy forecast" loading="lazy"></figure></div>
           <div class="decision-grid">
             <div class="decision-card"><span class="mini-label">Forecast</span><h3>Timetable-driven</h3><p>Class end times from four faculties become an expected crowd per hour, precomputed so the API reads a single row.</p></div>
             <div class="decision-card"><span class="mini-label">Ground truth</span><h3>One-tap reports</h3><p>Crowded / quiet votes with cooldowns and an undo, calibrated daily against the forecast.</p></div>
