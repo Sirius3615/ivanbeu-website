@@ -143,3 +143,17 @@
   .feature-list { grid-template-columns: 1fr; }
   .usage-figure { padding: 18px 14px 12px; }
 }
+
+/* TransitWatch case study: official app vs TransitWatch comparison */
+.compare { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px clamp(22px, 4vw, 48px); margin-top: 45px; padding: clamp(26px, 4vw, 48px); background: linear-gradient(135deg, #cbd7eb, var(--signal-light)); border: 1px solid var(--line-strong); }
+.compare-label { font-family: var(--mono); font-size: .62rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.compare-label--ours { color: var(--ink); }
+.compare figure { margin: 0 0 18px; }
+.compare img { display: block; width: 100%; height: auto; border: 5px solid var(--ink); border-radius: 30px; box-shadow: 0 18px 38px rgba(29,36,33,.18); }
+.compare figure:not(.compare-ours) img { opacity: .9; }
+.compare figcaption { margin-top: 12px; font-family: var(--mono); font-size: .6rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.compare-note { margin-top: 12px; color: var(--muted); font-size: .78rem; }
+@media (max-width: 520px) {
+  .compare { gap: 12px 14px; padding: 20px 14px; }
+  .compare img { border-width: 3px; border-radius: 18px; }
+}

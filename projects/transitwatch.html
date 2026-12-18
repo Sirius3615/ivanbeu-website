@@ -28,7 +28,7 @@
       </div>
     </header>
     <div class="case-body case-shell">
-      <aside class="case-aside"><span class="mini-label">On this page</span><ol><li><a href="#brief">The problem <span>01</span></a></li><li><a href="#system">Data &amp; architecture <span>02</span></a></li><li><a href="#planner">Trip planning <span>03</span></a></li><li><a href="#experience">On the ride <span>04</span></a></li></ol></aside>
+      <aside class="case-aside"><span class="mini-label">On this page</span><ol><li><a href="#brief">The problem <span>01</span></a></li><li><a href="#system">Data &amp; architecture <span>02</span></a></li><li><a href="#planner">Trip planning <span>03</span></a></li><li><a href="#experience">On the ride <span>04</span></a></li><li><a href="#compare">Compared <span>05</span></a></li></ol></aside>
       <article class="case-content">
         <section class="case-section" id="brief">
           <div class="case-section-head"><span>01</span><h2>Waiting for a bus should not mean guessing.</h2></div>
@@ -67,6 +67,21 @@
           <p>Follow a bus and the Lock Screen and Dynamic Island show a small stop map that counts down to it. Once you board, the activity switches to riding mode and tells you when to get off, with alerts only for the stop you chose. At street zoom, each bus is drawn as a small model in Promet’s white and yellow livery, and stops appear as shelters facing the road.</p>
           <div class="screen-pair" aria-label="Additional TransitWatch interface screens"><figure><img src="/assets/transitwatch/bus.jpg" alt="TransitWatch live bus card for line 9 with its delay, next stops and an I’m on this bus button" loading="lazy"></figure><figure><img src="/assets/transitwatch/lines.jpg" alt="TransitWatch list of lines with live buses and cancellation alerts" loading="lazy"></figure></div>
           <div class="outcome-grid"><div class="outcome-card"><span class="mini-label">Design principle</span><h3>Honest over optimistic</h3><p>The app says when it does not know. A cancelled or untracked bus is labelled, not hidden behind a countdown.</p></div><div class="outcome-card"><span class="mini-label">Current state</span><h3>Active development</h3><p>The planner, Live Activities and ticketing are still being refined on real rides around Split.</p></div></div>
+        </section>
+        <section class="case-section" id="compare">
+          <div class="case-section-head"><span>05</span><h2>Same buses, a different first screen.</h2></div>
+          <p class="lede">Promet’s official app is the reference point every rider in Split already knows. TransitWatch uses the same network and fleet data, but starts from a different question: where is my bus right now?</p>
+          <p>The official app opens on a grid of menu tiles, and its map shows stops with the line numbers that serve them. TransitWatch opens on the live map itself, with every bus moving along its route, and a tap on a stop lists each departure as live, planned or cancelled with a countdown.</p>
+          <div class="compare" aria-label="Official Promet Split app screens next to TransitWatch screens">
+            <div class="compare-label">Official Promet Split app</div>
+            <div class="compare-label compare-label--ours">TransitWatch</div>
+            <figure><img src="/assets/transitwatch/official-home.jpg" alt="Official Promet Split app home screen with menu tiles" loading="lazy"><figcaption>Home / menu tiles</figcaption></figure>
+            <figure class="compare-ours"><img src="/assets/transitwatch/terrain.jpg" alt="TransitWatch home screen: a 3D live map with buses on their routes" loading="lazy"><figcaption>Home / live map of every bus</figcaption></figure>
+            <figure><img src="/assets/transitwatch/official-stops.jpg" alt="Official Promet Split app map of nearby stops with a stop popup listing lines 012 and 021" loading="lazy"><figcaption>Stop / lines that serve it</figcaption></figure>
+            <figure class="compare-ours"><img src="/assets/transitwatch/stop.jpg" alt="TransitWatch stop sheet with live, cancelled and planned departures and countdowns" loading="lazy"><figcaption>Stop / live departures and countdowns</figcaption></figure>
+          </div>
+          <p class="compare-note">Official screens are Promet’s own App Store screenshots, shown for comparison.</p>
+          <div class="outcome-grid"><div class="outcome-card"><span class="mini-label">Starting point</span><h3>2.0 / 5 on the App Store</h3><p>The official Promet Split app averages 2.0 from 285 ratings on the Croatian App Store (December 2026).</p></div><div class="outcome-card"><span class="mini-label">The difference</span><h3>Built around the next bus</h3><p>Live positions, delays and cancellations come first, and the trip follows the rider onto the Lock Screen.</p></div></div>
         </section>
       </article>
     </div>
