@@ -1,359 +1,123 @@
 <!doctype html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#e9e7df">
+  <meta name="theme-color" content="#0d0d0e">
   <meta name="description"
     content="Ivan Begonja is an Electronics and Computer Engineering student at FESB focused on electric mobility, embedded systems and connected products.">
   <meta property="og:title" content="Ivan Begonja — Electronics & Software">
   <meta property="og:description" content="Connected products, built from circuit to interface.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://ivanb.eu/assets/og-portfolio.png">
+  <meta property="og:image" content="https://ivanbegonja.com/assets/og-portfolio.png">
   <meta property="og:image:width" content="1672">
   <meta property="og:image:height" content="941">
   <meta property="og:image:alt" content="Ivan Begonja — Electronics and Software, with a circuit-board illustration">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://ivanb.eu/assets/og-portfolio.png">
+  <meta name="twitter:image" content="https://ivanbegonja.com/assets/og-portfolio.png">
   <title>Ivan Begonja — Electronics & Software</title>
-  <link rel="stylesheet" href="/css/site.css">
-  <script src="/js/site.js" defer></script>
+  <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/fonts.css?v=20261225">
+  <link rel="stylesheet" href="/css/home.css?v=20261225">
+  <link rel="modulepreload" href="/js/vendor/three.module.min.js">
+  <script src="/js/site.js?v=20261225" defer></script>
 </head>
 
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="nav shell" aria-label="Main navigation">
-      <a class="brand" href="/" aria-label="Ivan Begonja, home">
-        <span class="brand-mark">IB</span>
-        <span>Ivan Begonja <small>/ Electronics + software</small></span>
-      </a>
-      <button class="menu-button" type="button" data-menu aria-expanded="false" aria-controls="nav-links">Menu</button>
-      <ul class="nav-links" id="nav-links" data-nav-links>
-        <li><a href="#work"><span class="nav-index">01</span>Work</a></li>
-        <li><a href="/blog/"><span class="nav-index">02</span>Ideas</a></li>
-        <li><a href="#about"><span class="nav-index">03</span>About</a></li>
-        <li><a href="#contact"><span class="nav-index">04</span>Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+<a class="skip" href="#work">Skip to the work</a>
+<main>
+  <div id="film"><div id="stage"><div id="air"></div>
+    <nav aria-label="Main navigation"><a href="/">Ivan Begonja</a><div><a href="#work">Work</a><a href="#ideas">Ideas</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+    <h1 class="word" id="w0" data-t="-1,0,.45,.95">Ivan Begonja</h1>
+    <h2 class="word" id="w1" data-t=".85,1.3,2.05,2.45">UniFesb</h2>
+    <h2 class="word" id="w3" data-t="2.5,3,3.65,4.05">TransitWatch</h2>
+    <h2 class="word" id="w4" data-t="4.1,4.55,5.25,5.65">BetterNMS</h2>
+    <h2 class="word" id="w5" data-t="6.25,6.8,7.35,7.7">Wawe Home</h2>
+    <h2 class="word" id="w6" data-t="7.8,8.25,8.85,9.15">Cabinet Planner</h2>
+    <h2 class="word" id="w7" data-t="9.25,9.65,40,41">BeyondSpaceNews</h2>
+    <canvas id="c" role="img" aria-label="Ivan’s apps and hardware shown on real devices in a studio. Drag to turn them, move to change the light."></canvas>
+    <div class="veil" data-t="1,1.35,2.3,2.6"></div><div class="floor"></div>
+    <div class="say low info desk" data-t="-1,0,.4,.8"><p>I turn electronics and software into useful, understandable products.<span> From the first circuit trace to the final tap.</span></p><p class="fact"><b>Studying</b>Electronics and Computer Engineering at FESB</p><p class="fact"><b>Heading for</b>Electric mobility: batteries, power conversion and embedded control</p><a href="#work">See all the work</a></div>
+    <div class="say low info" data-t="1,1.35,2.05,2.35"><p>One app for student life at FESB.<span> Timetable, grades, canteens, tasks and a focus timer, on iPhone, iPad, Apple Watch and Android.</span></p><p class="fact"><b>Built with</b>Swift, SwiftUI, Kotlin, Jetpack Compose, Cloudflare Workers</p><p class="fact"><b>In use</b>About 650 visitors on a weekday, over 190,000 requests since October</p><a href="/projects/unifesb.html">Read the case study</a></div>
+    <div class="say low info" data-t="2.7,3.05,3.65,3.95"><p>Every bus in Split, live on one map.<span> Honest departures, a trip planner, and a ride that follows you onto the Lock Screen.</span></p><p class="fact"><b>Built with</b>Swift, MapKit, ActivityKit, GTFS, Python</p><p class="fact"><b>Status</b>In active development, tested on real rides around Split</p><a href="/projects/transitwatch.html">Read the case study</a></div>
+    <div class="say low info" data-t="4.3,4.6,5.25,5.55"><p>Network monitoring you host yourself.<span> Devices, racks, cables and alerts in one place, for the engineer who gets the call at 3 a.m.</span></p><p class="fact"><b>Built with</b>Go, PostgreSQL, Nuxt 3, TypeScript, SNMP</p><p class="fact"><b>Tested on</b>691 devices and 10,200 ports on one server, in about 60 MB of memory</p><a href="/projects/betternms.html">Read the case study</a></div>
+    <div class="say low info" data-t="6.5,6.85,7.35,7.6"><p>A smart switch with its own firmware, cloud and app.<span> Drawn here from its original part files.</span></p><p class="fact"><b>Built with</b>ESP32, custom circuit boards, Flutter, Appwrite</p><p class="fact"><b>Status</b>2023 to 2026. Reached a working beta, now archived</p><a href="/projects/wawe-home.html">Read the case study</a></div>
+    <div class="say low info" data-t="8,8.3,8.85,9.1"><p>Draw the cabinets. Get the cut list and the costs.<span> Plan in 2D, check it in 3D, then hand the drawings to the workshop.</span></p><p class="fact"><b>Built with</b>Three.js, with layouts proposed from a sketch or a photo</p><p class="fact"><b>Status</b>Live and in active development</p><a href="/projects/cabinet-planner.html">Read the case study</a></div>
+    <div class="say low info" data-t="9.4,9.7,40,41"><p>Space news, launches and NASA data in one place.<span> With the live position of the International Space Station.</span></p><p class="fact"><b>Built with</b>Nuxt 3, Nitro, Appwrite</p><p class="fact"><b>Status</b>Ran from 2021 to 2025. The archive is still online</p><a href="/projects/beyond-space-news.html">Read the case study</a></div>
+  </div></div>
 
-  <main id="main">
-    <section class="hero shell">
-      <div class="hero-copy">
-        <div>
-          <div class="eyebrow">Electronics &amp; Computer Engineering — Zadar, Croatia</div>
-          <h1>I build things that <em>sense, think</em> &amp; connect.</h1>
-          <p class="hero-intro">From the first circuit trace to the final tap, I turn electronics and software into
-            useful, understandable products.</p>
-        </div>
-        <div class="hero-bottom">
-          <a class="primary-link" href="#work">Explore selected work</a>
-          <div class="availability">Open to ambitious engineering opportunities</div>
-        </div>
-      </div>
-      <div class="circuit-board"
-        aria-label="Abstract circuit diagram connecting hardware, firmware, application and cloud">
-        <span class="trace trace-a"></span><span class="trace trace-b"></span><span class="trace trace-c"></span>
-        <div class="core">
-          <div class="core-text"><span>Integrated system</span><strong>HW<br>+ SW</strong></div>
-        </div>
-        <span class="pin pin-1">Hardware</span><span class="pin pin-2">Firmware</span><span
-          class="pin pin-3">Interface</span><span class="pin pin-4">Cloud</span>
-        <div class="board-readout">REV 02.6<br>STATUS / BUILDING<br>44.1194° N / 15.2314° E</div>
-      </div>
-    </section>
-
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track">
-        <span>PCB design</span><span>SwiftUI</span><span>Go &amp; PostgreSQL</span><span>ESP32</span><span>Network telemetry</span><span>Product thinking</span><span>IoT
-          systems</span><span>Vue &amp; Nuxt</span><span>PCB
-          design</span><span>SwiftUI</span><span>Go &amp; PostgreSQL</span><span>ESP32</span><span>Network telemetry</span><span>Product thinking</span><span>IoT
-          systems</span><span>Vue &amp; Nuxt</span>
-      </div>
+  <section id="work" class="night">
+    <h2>All the work</h2>
+    <div class="cards">
+      <a href="/projects/unifesb.html"><div class="pic phones"><img src="/assets/unifesb/v2-week.jpg?v=20261225" alt="" loading="lazy"><img src="/assets/unifesb/v2-home.jpg?v=20261225" alt="" loading="lazy"><img src="/assets/unifesb/v2-menza.jpg?v=20261225" alt="" loading="lazy"></div><h3>UniFesb</h3><p>The student app for FESB: timetable, grades, canteens, tasks and a focus timer.</p><p class="dim">iPhone, iPad, Apple Watch and Android. Live</p></a>
+      <a href="/projects/transitwatch.html"><div class="pic phones"><img src="/assets/transitwatch/stop.jpg?v=20261225" alt="" loading="lazy"><img src="/assets/transitwatch/terrain.jpg?v=20261225" alt="" loading="lazy"><img src="/assets/transitwatch/trip.jpg?v=20261225" alt="" loading="lazy"></div><h3>TransitWatch</h3><p>Live buses, honest departures and trip planning for Split.</p><p class="dim">iPhone. In active development</p></a>
+      <a href="/projects/betternms.html"><div class="pic"><img src="/assets/film/nms.jpg" alt="" loading="lazy"></div><h3>BetterNMS</h3><p>Self-hosted network monitoring, rack drawings and equipment records.</p><p class="dim">Go and PostgreSQL. Live</p></a>
+      <a href="/projects/wawe-home.html"><div class="pic"><img class="part" src="/wawe-img.png" alt="" loading="lazy"></div><h3>Wawe Home</h3><p>Modular smart switches and sensors with their own cloud and app.</p><p class="dim">Hardware, firmware and app. 2023 to 2026</p></a>
+      <a href="/projects/cabinet-planner.html"><div class="pic"><img src="/assets/film/cab.jpg" alt="" loading="lazy"></div><h3>Cabinet Planner</h3><p>Cabinet design in 2D and 3D that ends in a cut list.</p><p class="dim">Web. Live</p></a>
+      <a href="/projects/beyond-space-news.html"><div class="pic"><img src="/assets/film/bsn.jpg" alt="" loading="lazy"></div><h3>BeyondSpaceNews</h3><p>Spaceflight news, launches and the live position of the ISS.</p><p class="dim">Web. 2021 to 2025</p></a>
+      <a href="/projects/ssteh.html"><div class="pic"><img class="part" src="/ssteh-img.png" alt="" loading="lazy"></div><h3>Ssteh</h3><p>A place for high-school students to find and share study material.</p><p class="dim">Web. 2022</p></a>
+      <a href="/projects/luggie.html"><div class="pic"><img src="/luggie.png" alt="" loading="lazy"></div><h3>Luggie</h3><p>Task hand-offs for resort luggage and transport teams.</p><p class="dim">Flutter prototype. 2023</p></a>
+      <a href="/projects/ai-werable.html"><div class="pic"><img src="/waweai.png" alt="" loading="lazy"></div><h3>AI Wearable</h3><p>What an assistant becomes as an object you wear.</p><p class="dim">Private prototyping</p></a>
     </div>
+  </section>
 
-    <section class="section shell" id="work">
-      <div class="section-heading reveal">
-        <div class="kicker">Selected work / 2021—Now</div>
-        <div>
-          <h2>Built across the whole signal path.</h2>
-          <p>Projects where software meets the physical world, from smart-home hardware to operational tools and digital
-            platforms.</p>
-        </div>
+  <section id="use" class="day-sec">
+    <div class="use">
+      <div>
+        <h2>Used every day</h2>
+        <p class="big">UniFesb launched on 1 October 2026. These are its unique visitors for every day since.</p>
+        <dl><div><dt>unique visitors on a typical weekday</dt><dd>650</dd></div><div><dt>on the busiest day, 27 October</dt><dd>762</dd></div><div><dt>requests answered since launch</dt><dd>190k+</dd></div></dl>
       </div>
+      <figure><svg class="usage-chart" viewBox="0 -4 900 286" role="img" aria-label="Daily unique visitors to unifesb.com from 29 September to 17 December 2026, rising from about 200 at launch to about 650 on weekdays"><g class="grid"><line x1="36" x2="900" y1="202.5" y2="202.5"/><text x="28" y="206.5" text-anchor="end">200</text><line x1="36" x2="900" y1="145.0" y2="145.0"/><text x="28" y="149.0" text-anchor="end">400</text><line x1="36" x2="900" y1="87.5" y2="87.5"/><text x="28" y="91.5" text-anchor="end">600</text></g><rect x="37.0" y="203.7" width="8.8" height="56.3" rx="1.5" class="wd"><title>29 Sep: 196 unique visitors</title></rect><rect x="47.8" y="199.6" width="8.8" height="60.4" rx="1.5" class="wd"><title>30 Sep: 210 unique visitors</title></rect><rect x="58.6" y="193.3" width="8.8" height="66.7" rx="1.5" class="wd"><title>1 Oct: 232 unique visitors</title></rect><rect x="69.4" y="197.9" width="8.8" height="62.1" rx="1.5" class="wd"><title>2 Oct: 216 unique visitors</title></rect><rect x="80.2" y="218.9" width="8.8" height="41.1" rx="1.5" class="we"><title>3 Oct: 143 unique visitors</title></rect><rect x="91.0" y="225.2" width="8.8" height="34.8" rx="1.5" class="we"><title>4 Oct: 121 unique visitors</title></rect><rect x="101.8" y="184.4" width="8.8" height="75.6" rx="1.5" class="wd"><title>5 Oct: 263 unique visitors</title></rect><rect x="112.6" y="200.5" width="8.8" height="59.5" rx="1.5" class="wd"><title>6 Oct: 207 unique visitors</title></rect><rect x="123.4" y="212.6" width="8.8" height="47.4" rx="1.5" class="wd"><title>7 Oct: 165 unique visitors</title></rect><rect x="134.2" y="146.4" width="8.8" height="113.6" rx="1.5" class="wd"><title>8 Oct: 395 unique visitors</title></rect><rect x="145.0" y="191.3" width="8.8" height="68.7" rx="1.5" class="wd"><title>9 Oct: 239 unique visitors</title></rect><rect x="155.8" y="211.4" width="8.8" height="48.6" rx="1.5" class="we"><title>10 Oct: 169 unique visitors</title></rect><rect x="166.6" y="214.6" width="8.8" height="45.4" rx="1.5" class="we"><title>11 Oct: 158 unique visitors</title></rect><rect x="177.4" y="203.7" width="8.8" height="56.3" rx="1.5" class="wd"><title>12 Oct: 196 unique visitors</title></rect><rect x="188.2" y="163.7" width="8.8" height="96.3" rx="1.5" class="wd"><title>13 Oct: 335 unique visitors</title></rect><rect x="199.0" y="100.4" width="8.8" height="159.6" rx="1.5" class="wd"><title>14 Oct: 555 unique visitors</title></rect><rect x="209.8" y="73.4" width="8.8" height="186.6" rx="1.5" class="wd"><title>15 Oct: 649 unique visitors</title></rect><rect x="220.6" y="95.3" width="8.8" height="164.7" rx="1.5" class="wd"><title>16 Oct: 573 unique visitors</title></rect><rect x="231.4" y="149.0" width="8.8" height="111.0" rx="1.5" class="we"><title>17 Oct: 386 unique visitors</title></rect><rect x="242.2" y="130.9" width="8.8" height="129.1" rx="1.5" class="we"><title>18 Oct: 449 unique visitors</title></rect><rect x="253.0" y="75.1" width="8.8" height="184.9" rx="1.5" class="wd"><title>19 Oct: 643 unique visitors</title></rect><rect x="263.8" y="61.9" width="8.8" height="198.1" rx="1.5" class="wd"><title>20 Oct: 689 unique visitors</title></rect><rect x="274.6" y="87.5" width="8.8" height="172.5" rx="1.5" class="wd"><title>21 Oct: 600 unique visitors</title></rect><rect x="285.4" y="85.5" width="8.8" height="174.5" rx="1.5" class="wd"><title>22 Oct: 607 unique visitors</title></rect><rect x="296.2" y="105.3" width="8.8" height="154.7" rx="1.5" class="wd"><title>23 Oct: 538 unique visitors</title></rect><rect x="307.0" y="134.9" width="8.8" height="125.1" rx="1.5" class="we"><title>24 Oct: 435 unique visitors</title></rect><rect x="317.8" y="127.5" width="8.8" height="132.5" rx="1.5" class="we"><title>25 Oct: 461 unique visitors</title></rect><rect x="328.6" y="78.6" width="8.8" height="181.4" rx="1.5" class="wd"><title>26 Oct: 631 unique visitors</title></rect><rect x="339.4" y="40.9" width="8.8" height="219.1" rx="1.5" class="wd"><title>27 Oct: 762 unique visitors</title></rect><rect x="350.2" y="78.3" width="8.8" height="181.7" rx="1.5" class="wd"><title>28 Oct: 632 unique visitors</title></rect><rect x="361.0" y="68.8" width="8.8" height="191.2" rx="1.5" class="wd"><title>29 Oct: 665 unique visitors</title></rect><rect x="371.8" y="63.1" width="8.8" height="196.9" rx="1.5" class="wd"><title>30 Oct: 685 unique visitors</title></rect><rect x="382.6" y="136.7" width="8.8" height="123.3" rx="1.5" class="we"><title>31 Oct: 429 unique visitors</title></rect><rect x="393.4" y="109.6" width="8.8" height="150.4" rx="1.5" class="we"><title>1 Nov: 523 unique visitors</title></rect><rect x="404.2" y="79.4" width="8.8" height="180.6" rx="1.5" class="wd"><title>2 Nov: 628 unique visitors</title></rect><rect x="415.0" y="79.2" width="8.8" height="180.8" rx="1.5" class="wd"><title>3 Nov: 629 unique visitors</title></rect><rect x="425.8" y="71.7" width="8.8" height="188.3" rx="1.5" class="wd"><title>4 Nov: 655 unique visitors</title></rect><rect x="436.6" y="76.6" width="8.8" height="183.4" rx="1.5" class="wd"><title>5 Nov: 638 unique visitors</title></rect><rect x="447.4" y="108.2" width="8.8" height="151.8" rx="1.5" class="wd"><title>6 Nov: 528 unique visitors</title></rect><rect x="458.2" y="132.6" width="8.8" height="127.4" rx="1.5" class="we"><title>7 Nov: 443 unique visitors</title></rect><rect x="469.0" y="128.3" width="8.8" height="131.7" rx="1.5" class="we"><title>8 Nov: 458 unique visitors</title></rect><rect x="479.8" y="81.8" width="8.8" height="178.2" rx="1.5" class="wd"><title>9 Nov: 620 unique visitors</title></rect><rect x="490.6" y="79.4" width="8.8" height="180.6" rx="1.5" class="wd"><title>10 Nov: 628 unique visitors</title></rect><rect x="501.4" y="99.6" width="8.8" height="160.4" rx="1.5" class="wd"><title>11 Nov: 558 unique visitors</title></rect><rect x="512.2" y="82.3" width="8.8" height="177.7" rx="1.5" class="wd"><title>12 Nov: 618 unique visitors</title></rect><rect x="523.0" y="113.1" width="8.8" height="146.9" rx="1.5" class="wd"><title>13 Nov: 511 unique visitors</title></rect><rect x="533.8" y="146.4" width="8.8" height="113.6" rx="1.5" class="we"><title>14 Nov: 395 unique visitors</title></rect><rect x="544.6" y="92.4" width="8.8" height="167.6" rx="1.5" class="we"><title>15 Nov: 583 unique visitors</title></rect><rect x="555.4" y="111.1" width="8.8" height="148.9" rx="1.5" class="wd"><title>16 Nov: 518 unique visitors</title></rect><rect x="566.2" y="104.5" width="8.8" height="155.5" rx="1.5" class="wd"><title>17 Nov: 541 unique visitors</title></rect><rect x="577.0" y="141.3" width="8.8" height="118.7" rx="1.5" class="wd"><title>18 Nov: 413 unique visitors</title></rect><rect x="587.8" y="118.6" width="8.8" height="141.4" rx="1.5" class="wd"><title>19 Nov: 492 unique visitors</title></rect><rect x="598.6" y="133.8" width="8.8" height="126.2" rx="1.5" class="wd"><title>20 Nov: 439 unique visitors</title></rect><rect x="609.4" y="165.1" width="8.8" height="94.9" rx="1.5" class="we"><title>21 Nov: 330 unique visitors</title></rect><rect x="620.2" y="143.6" width="8.8" height="116.4" rx="1.5" class="we"><title>22 Nov: 405 unique visitors</title></rect><rect x="631.0" y="107.3" width="8.8" height="152.7" rx="1.5" class="wd"><title>23 Nov: 531 unique visitors</title></rect><rect x="641.8" y="131.2" width="8.8" height="128.8" rx="1.5" class="wd"><title>24 Nov: 448 unique visitors</title></rect><rect x="652.6" y="133.8" width="8.8" height="126.2" rx="1.5" class="wd"><title>25 Nov: 439 unique visitors</title></rect><rect x="663.4" y="75.7" width="8.8" height="184.3" rx="1.5" class="wd"><title>26 Nov: 641 unique visitors</title></rect><rect x="674.2" y="71.1" width="8.8" height="188.9" rx="1.5" class="wd"><title>27 Nov: 657 unique visitors</title></rect><rect x="685.0" y="142.4" width="8.8" height="117.6" rx="1.5" class="we"><title>28 Nov: 409 unique visitors</title></rect><rect x="695.8" y="120.3" width="8.8" height="139.7" rx="1.5" class="we"><title>29 Nov: 486 unique visitors</title></rect><rect x="706.6" y="71.4" width="8.8" height="188.6" rx="1.5" class="wd"><title>30 Nov: 656 unique visitors</title></rect><rect x="717.4" y="52.1" width="8.8" height="207.9" rx="1.5" class="wd"><title>1 Dec: 723 unique visitors</title></rect><rect x="728.2" y="79.4" width="8.8" height="180.6" rx="1.5" class="wd"><title>2 Dec: 628 unique visitors</title></rect><rect x="739.0" y="83.8" width="8.8" height="176.2" rx="1.5" class="wd"><title>3 Dec: 613 unique visitors</title></rect><rect x="749.8" y="77.1" width="8.8" height="182.9" rx="1.5" class="wd"><title>4 Dec: 636 unique visitors</title></rect><rect x="760.6" y="143.8" width="8.8" height="116.2" rx="1.5" class="we"><title>5 Dec: 404 unique visitors</title></rect><rect x="771.4" y="127.5" width="8.8" height="132.5" rx="1.5" class="we"><title>6 Dec: 461 unique visitors</title></rect><rect x="782.2" y="67.1" width="8.8" height="192.9" rx="1.5" class="wd"><title>7 Dec: 671 unique visitors</title></rect><rect x="793.0" y="68.0" width="8.8" height="192.0" rx="1.5" class="wd"><title>8 Dec: 668 unique visitors</title></rect><rect x="803.8" y="60.2" width="8.8" height="199.8" rx="1.5" class="wd"><title>9 Dec: 695 unique visitors</title></rect><rect x="814.6" y="66.8" width="8.8" height="193.2" rx="1.5" class="wd"><title>10 Dec: 672 unique visitors</title></rect><rect x="825.4" y="57.9" width="8.8" height="202.1" rx="1.5" class="wd"><title>11 Dec: 703 unique visitors</title></rect><rect x="836.2" y="136.4" width="8.8" height="123.6" rx="1.5" class="we"><title>12 Dec: 430 unique visitors</title></rect><rect x="847.0" y="122.9" width="8.8" height="137.1" rx="1.5" class="we"><title>13 Dec: 477 unique visitors</title></rect><rect x="857.8" y="63.1" width="8.8" height="196.9" rx="1.5" class="wd"><title>14 Dec: 685 unique visitors</title></rect><rect x="868.6" y="70.5" width="8.8" height="189.5" rx="1.5" class="wd"><title>15 Dec: 659 unique visitors</title></rect><rect x="879.4" y="67.4" width="8.8" height="192.6" rx="1.5" class="wd"><title>16 Dec: 670 unique visitors</title></rect><rect x="890.2" y="71.7" width="8.8" height="188.3" rx="1.5" class="wd"><title>17 Dec: 655 unique visitors</title></rect><g class="axis"><text x="57.6" y="278">Oct</text><text x="392.4" y="278">Nov</text><text x="716.4" y="278">Dec</text></g></svg><figcaption><span><i class="key key--wd"></i>Weekday</span><span><i class="key key--we"></i>Weekend</span><span>Source: Cloudflare zone analytics, unique IPs per day, 29 Sep – 17 Dec 2026</span></figcaption></figure>
+    </div>
+  </section>
 
-      <div class="project-list">
-        <a class="project-card reveal" href="/projects/transitwatch.html">
-          <div class="project-number">01 / 09</div>
-          <div class="project-info"><span class="status">Latest project · Native iOS</span>
-            <h3>TransitWatch</h3>
-            <p>A live bus companion for Split: every Promet bus on one map, honest departures for each stop, a
-              timetable-aware trip planner and Live Activities that guide the ride from the Lock Screen.</p>
-            <div class="project-meta"><span class="chip">SwiftUI</span><span class="chip">MapKit</span><span
-                class="chip">ActivityKit</span><span class="chip">GTFS</span><span class="chip">Routing</span></div><span
-              class="project-arrow">Open case study</span>
-          </div>
-          <div class="project-visual" data-code="MOB / 001">
-            <div class="app-collage" aria-label="TransitWatch app screens arranged as overlapping phones">
-              <div class="app-shot app-shot--schedule"><img src="/assets/transitwatch/stop.jpg"
-                  alt="TransitWatch stop departures with live and planned buses" loading="lazy"></div>
-              <div class="app-shot app-shot--home"><img src="/assets/transitwatch/terrain.jpg"
-                  alt="TransitWatch 3D terrain map of central Split with routes and live buses" loading="lazy"></div>
-              <div class="app-shot app-shot--canteens"><img src="/assets/transitwatch/trip.jpg"
-                  alt="TransitWatch trip planner comparing connections" loading="lazy"></div>
-            </div>
-          </div>
-        </a>
+  <section id="stack" class="night">
+    <h2>From the circuit to the cloud</h2>
+    <div class="layers">
+      <div><h3>Electronics</h3><p>Circuit boards and housings for connected switches and sensors.</p><p class="dim">Custom PCBs, ESP32, enclosure design</p><p class="dim">Used in Wawe Home, AI Wearable</p></div>
+      <div><h3>Firmware and devices</h3><p>Making hardware talk to the cloud, and reading what networks report.</p><p class="dim">ESP32 firmware, IoT protocols, SNMP, ICMP</p><p class="dim">Used in Wawe Home, BetterNMS</p></div>
+      <div><h3>Apps</h3><p>Native where it matters, shared where it helps.</p><p class="dim">Swift, SwiftUI, Kotlin, Jetpack Compose, watchOS, Flutter</p><p class="dim">Used in UniFesb, TransitWatch, Wawe Home, Luggie</p></div>
+      <div><h3>Web and servers</h3><p>From one small program on your own machine to code at the network edge.</p><p class="dim">Go, PostgreSQL, TypeScript, Nuxt 3, Three.js, Cloudflare Workers, Appwrite</p><p class="dim">Used in BetterNMS, Cabinet Planner, BeyondSpaceNews, UniFesb</p></div>
+    </div>
+    <div class="years" role="list" aria-label="Projects by year">
+      <div class="axis" aria-hidden="true"><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+      <a role="listitem" href="/projects/beyond-space-news.html" aria-label="BeyondSpaceNews, 2021 to 2025"><span style="grid-column:1/6"><b>BeyondSpaceNews</b></span></a>
+      <a role="listitem" href="/projects/ssteh.html" aria-label="Ssteh, 2022"><span style="grid-column:2/3"><b>Ssteh</b></span></a>
+      <a role="listitem" href="/projects/luggie.html" aria-label="Luggie, 2023"><span style="grid-column:3/4"><b>Luggie</b></span></a>
+      <a role="listitem" href="/projects/wawe-home.html" aria-label="Wawe Home, 2023 to 2026"><span style="grid-column:3/7"><b>Wawe Home</b></span></a>
+      <a role="listitem" href="/projects/cabinet-planner.html" aria-label="Cabinet Planner, 2025 to now"><span style="grid-column:5/7" class=now><b>Cabinet Planner</b></span></a>
+      <a role="listitem" href="/projects/betternms.html" aria-label="BetterNMS, 2026 to now"><span style="grid-column:6/7" class=now><b>BetterNMS</b></span></a>
+      <a role="listitem" href="/projects/transitwatch.html" aria-label="TransitWatch, 2026 to now"><span style="grid-column:6/7" class=now><b>TransitWatch</b></span></a>
+      <a role="listitem" href="/projects/unifesb.html" aria-label="UniFesb, 2026 to now"><span style="grid-column:6/7" class=now><b>UniFesb</b></span></a>
+    </div>
+  </section>
 
-        <a class="project-card reveal" href="/projects/betternms.html">
-          <div class="project-number">02 / 09</div>
-          <div class="project-info"><span class="status">Network platform · Live</span>
-            <h3>BetterNMS</h3>
-            <p>Commercial self-hosted network monitoring, physical DCIM and IT asset intelligence built for engineers at
-              3 A.M.—powered by a single Go binary and PostgreSQL.</p>
-            <div class="project-meta"><span class="chip">Go</span><span class="chip">PostgreSQL</span><span
-                class="chip">Nuxt 3</span><span class="chip">SNMP / Telemetry</span><span
-                class="chip">DCIM</span></div><span class="project-arrow">Open case study</span>
-          </div>
-          <div class="project-visual project-visual--natural" data-code="NET / 002"><img
-              src="/assets/betternms/overview.png"
-              alt="BetterNMS console overview showing real-time network telemetry, device inventory and status metrics" loading="lazy"></div>
-        </a>
+  <section id="ideas" class="day-sec">
+    <h2>What I think should come next</h2>
+    <ul class="reads">
+      <li class="lead"><a href="/blog/humanoids-ai-robots.html"><b>Humanoids are a software problem wearing a hardware body</b><p>Capable robots will come from intelligence, redundancy and scale, not perfect hardware alone.</p></a></li>
+      <li><a href="/blog/electric-vehicles-renewables.html"><b>The EV transition will be won by efficiency, not battery size</b><p>Better vehicles, ubiquitous charging and honest education matter more than headline capacity.</p></a></li>
+      <li><a href="/blog/ai-agents-local-first.html"><b>AI agents become infrastructure when they can run locally</b><p>The useful future is private, affordable and dependable enough to trust with real work.</p></a></li>
+      <li><a href="/blog/drone-delivery-default.html"><b>Drone delivery should become boring infrastructure</b><p>For lightweight parcels and groceries, the default journey should be direct and automated.</p></a></li>
+      <li><a href="/blog/autonomous-vehicles-tesla-waymo.html"><b>Tesla has the better path to autonomy, but vision should not stand alone</b><p>Fleet learning can scale the intelligence. Sensor and system redundancy can make it dependable.</p></a></li>
+    </ul>
+    <a class="more" href="/blog/">All ideas</a>
+  </section>
 
-        <a class="project-card reveal" href="/projects/unifesb.html">
-          <div class="project-number">03 / 09</div>
-          <div class="project-info"><span class="status">Student super-app · Live on App Store + Google Play</span>
-            <h3>UniFesb</h3>
-            <p>A private, local-first student app for FESB: timetables, grades, Merlin, X-ica spending, canteen crowd
-              forecasts, flashcards and a focus timer. Around 650 unique visitors a day.</p>
-            <div class="project-meta"><span class="chip">SwiftUI</span><span class="chip">Compose</span><span
-                class="chip">watchOS</span><span class="chip">Cloudflare</span></div><span class="project-arrow">Open case
-              study</span>
-          </div>
-          <div class="project-visual" data-code="IOS + ANDROID / 003">
-            <div class="app-collage" aria-label="UniFesb app screens arranged as overlapping phones">
-              <div class="app-shot app-shot--schedule"><img src="/assets/unifesb/v2-week.jpg?v=20261218"
-                  alt="UniFesb weekly timetable" loading="lazy"></div>
-              <div class="app-shot app-shot--home"><img src="/assets/unifesb/v2-home.jpg?v=20261218"
-                  alt="UniFesb home dashboard" loading="lazy"></div>
-              <div class="app-shot app-shot--canteens"><img src="/assets/unifesb/v2-menza.jpg?v=20261218"
-                  alt="UniFesb canteen crowd graphs" loading="lazy"></div>
-            </div>
-          </div>
-        </a>
+  <section id="about" class="day-sec">
+    <div class="about">
+      <div><h2>Curious by default. Serious about systems.</h2>
+        <p class="big">I’m Ivan, a <span data-birthdate="2005-07-26">21</span>-year-old student based in Zadar, studying Electronics and Computer Engineering at FESB. I learn quickly, take ownership, and look for what can be simplified, measured, automated or improved.</p></div>
+      <div><div><h3>Electric mobility</h3><p>My clearest long-term direction: battery systems, power conversion, sensing, embedded control and the engineering that turns energy into motion.</p></div><div><h3>Spaceflight systems</h3><p>Extreme constraints and ambitious engineering. It inspired BeyondSpaceNews and still shapes how I think about reliability and telemetry.</p></div><div><h3>Precision products</h3><p>Consumer hardware where motors, airflow, power electronics, sensors and industrial design resolve into something that feels simple in use.</p></div><div><h3>Engineering mindset</h3><p>I move comfortably between hardware and software, learn unfamiliar tools fast, and treat every responsibility as a chance to make the outcome more reliable.</p></div></div>
+    </div>
+  </section>
 
-        <a class="project-card reveal" href="/projects/wawe-home.html">
-          <div class="project-number">04 / 09</div>
-          <div class="project-info"><span class="status">Founder project · Archived</span>
-            <h3>Wawe Home</h3>
-            <p>A modular smart-home ecosystem that makes switches, sensors, schedules and automations feel
-              straightforward.</p>
-            <div class="project-meta"><span class="chip">ESP32</span><span class="chip">PCB</span><span
-                class="chip">Flutter</span><span class="chip">Appwrite</span></div><span class="project-arrow">Open case
-              study</span>
-          </div>
-          <div class="project-visual" data-code="IOT / 004"><img src="/wawe-img.png"
-              alt="Wawe Home mobile app shown on three phones" loading="lazy"></div>
-        </a>
-
-        <a class="project-card reveal" href="/projects/beyond-space-news.html">
-          <div class="project-number">05 / 09</div>
-          <div class="project-info"><span class="status">Space data portal · 2021—25</span>
-            <h3>BeyondSpaceNews</h3>
-            <p>A Nuxt-powered hub aggregating spaceflight news, NASA datasets, live ISS positioning and launch data
-              through a resilient server API layer.</p>
-            <div class="project-meta"><span class="chip">Nuxt 3</span><span class="chip">Nitro</span><span
-                class="chip">Appwrite</span></div><span class="project-arrow">Open case study</span>
-          </div>
-          <div class="project-visual project-visual--natural" data-code="MEDIA / 005"><img
-              src="/assets/beyond-space-news.jpg"
-              alt="BeyondSpaceNews launch dashboard showing Falcon 9 and upcoming missions" loading="lazy"></div>
-        </a>
-
-        <a class="project-card reveal" href="/projects/cabinet-planner.html">
-          <div class="project-number">06 / 09</div>
-          <div class="project-info"><span class="status">Production tool · Live</span>
-            <h3>Cabinet Planner</h3>
-            <p>A browser-based 2D and 3D cabinet planner that turns precise layouts into cut lists, BOMs, costs and
-              workshop-ready reports.</p>
-            <div class="project-meta"><span class="chip">Three.js</span><span class="chip">3D Web</span><span
-                class="chip">Manufacturing</span><span class="chip">AI</span></div><span class="project-arrow">Open case
-              study</span>
-          </div>
-          <div class="project-visual project-visual--natural" data-code="CAD / 006"><img
-              src="/assets/cabinet-planner/editor-3d.jpg"
-              alt="Cabinet Planner 3D editor showing a cabinet project and production tools" loading="lazy"></div>
-        </a>
-
-        <a class="project-card reveal" href="/projects/ssteh.html">
-          <div class="project-number">07 / 09</div>
-          <div class="project-info"><span class="status">Student platform · 2022</span>
-            <h3>Ssteh</h3>
-            <p>A learning-resource hub made to help high-school students find and share useful material without the
-              usual clutter.</p>
-            <div class="project-meta"><span class="chip">Web</span><span class="chip">Education</span><span
-                class="chip">Community</span></div><span class="project-arrow">Open case study</span>
-          </div>
-          <div class="project-visual" data-code="EDU / 007"><img src="/ssteh-img.png"
-              alt="Ssteh educational platform interface" loading="lazy"></div>
-        </a>
-
-        <a class="project-card reveal" href="/projects/luggie.html">
-          <div class="project-number">08 / 09</div>
-          <div class="project-info"><span class="status">Product prototype · 2023</span>
-            <h3>Luggie</h3>
-            <p>A mobile operations tool for resort luggage and transport teams, designed around clear ownership and
-              quick hand-offs.</p>
-            <div class="project-meta"><span class="chip">Flutter</span><span class="chip">Operations</span><span
-                class="chip">Mobile</span></div><span class="project-arrow">Open case study</span>
-          </div>
-          <div class="project-visual" data-code="OPS / 008"><img src="/luggie.png"
-              alt="Luggie mobile task and history screens" loading="lazy"></div>
-        </a>
-
-        <a class="project-card reveal" href="/projects/ai-werable.html">
-          <div class="project-number">09 / 09</div>
-          <div class="project-info"><span class="status">Exploration · In development</span>
-            <h3>AI Wearable</h3>
-            <p>An exploration of what a personal assistant becomes when it is designed as a discreet, purpose-built
-              object.</p>
-            <div class="project-meta"><span class="chip">AI</span><span class="chip">Embedded</span><span
-                class="chip">Interaction</span></div><span class="project-arrow">Open project log</span>
-          </div>
-          <div class="project-visual" data-code="R&amp;D / 009"><img src="/waweai.png"
-              alt="Early AI wearable project artwork" loading="lazy"></div>
-        </a>
-      </div>
-    </section>
-
-    <section class="section shell" id="ideas">
-      <div class="section-heading reveal">
-        <div class="kicker">Ideas / Field notes</div>
-        <div>
-          <h2>Opinions on where technology should go next.</h2>
-          <p>Notes on the systems I want to understand, build and help move from interesting prototypes into useful
-            infrastructure.</p>
-        </div>
-      </div>
-
-      <div class="ideas-grid">
-        <a class="idea-card reveal" href="/blog/humanoids-ai-robots.html">
-          <span class="idea-code">ROB / 001</span>
-          <div class="idea-schematic idea-schematic--robot" aria-hidden="true"><span></span></div>
-          <div class="idea-card-copy">
-            <div class="idea-meta"><span>Robotics</span><span>8 min</span></div>
-            <h3>Humanoids are a software problem wearing a hardware body</h3>
-            <p>Capable robots will come from intelligence, redundancy and scale—not perfect hardware alone.</p><span
-              class="idea-link">Read article</span>
-          </div>
-        </a>
-        <a class="idea-card reveal" href="/blog/electric-vehicles-renewables.html">
-          <span class="idea-code">EV / 002</span>
-          <div class="idea-schematic idea-schematic--energy" aria-hidden="true"><span></span></div>
-          <div class="idea-card-copy">
-            <div class="idea-meta"><span>Electric mobility</span><span>9 min</span></div>
-            <h3>The EV transition will be won by efficiency, not battery size</h3>
-            <p>Better vehicles, ubiquitous charging and honest education matter more than headline capacity.</p><span
-              class="idea-link">Read article</span>
-          </div>
-        </a>
-        <a class="idea-card reveal" href="/blog/ai-agents-local-first.html">
-          <span class="idea-code">AI / 003</span>
-          <div class="idea-schematic idea-schematic--agent" aria-hidden="true"><span></span></div>
-          <div class="idea-card-copy">
-            <div class="idea-meta"><span>AI agents</span><span>7 min</span></div>
-            <h3>AI agents become infrastructure when they can run locally</h3>
-            <p>The useful future is private, affordable and dependable enough to trust with real work.</p><span
-              class="idea-link">Read article</span>
-          </div>
-        </a>
-        <a class="idea-card reveal" href="/blog/drone-delivery-default.html">
-          <span class="idea-code">AIR / 004</span>
-          <div class="idea-schematic idea-schematic--drone" aria-hidden="true"><span></span></div>
-          <div class="idea-card-copy">
-            <div class="idea-meta"><span>Autonomous logistics</span><span>7 min</span></div>
-            <h3>Drone delivery should become boring infrastructure</h3>
-            <p>For lightweight parcels and groceries, the default journey should be direct and automated.</p><span
-              class="idea-link">Read article</span>
-          </div>
-        </a>
-        <a class="idea-card reveal" href="/blog/autonomous-vehicles-tesla-waymo.html">
-          <span class="idea-code">AV / 005</span>
-          <div class="idea-schematic idea-schematic--vehicle" aria-hidden="true"><span></span></div>
-          <div class="idea-card-copy">
-            <div class="idea-meta"><span>Autonomous vehicles</span><span>9 min</span></div>
-            <h3>Tesla has the better path to autonomy—but vision should not stand alone</h3>
-            <p>Fleet learning can scale the intelligence. Sensor and system redundancy can make it dependable.</p><span
-              class="idea-link">Read article</span>
-          </div>
-        </a>
-      </div>
-      <div class="ideas-footer reveal"><a class="primary-link" href="/blog/">Explore all ideas</a></div>
-    </section>
-
-    <section class="section shell" id="about">
-      <div class="about-grid reveal">
-        <div class="about-intro">
-          <div class="kicker">About / Direction</div>
-          <h2>Curious by default. Serious about systems.</h2>
-          <p>I’m Ivan, a <span data-age data-birthdate="2005-07-26">20</span>-year-old student based in Zadar, currently
-            studying Electronics and Computer Engineering at FESB.</p>
-          <p>I learn quickly, take ownership and give every task the best of my ability. Then I look for what can be
-            simplified, measured, automated or improved—the engineer’s instinct to understand the system and leave it
-            better than I found it.</p>
-          <div class="profile-facts">
-            <div><span>Based in</span><strong>Zadar, Croatia</strong></div>
-            <div><span>Current study</span><strong>Electronics + Computer Engineering</strong></div>
-          </div>
-        </div>
-        <div class="capability-list">
-          <div class="capability"><span class="index">01</span>
-            <div>
-              <h3>Electric mobility</h3>
-              <p>My clearest long-term direction: the electronics behind electric vehicles—battery systems, power
-                conversion, sensing, embedded control and the engineering that turns energy into motion.</p>
-            </div>
-          </div>
-          <div class="capability"><span class="index">02</span>
-            <div>
-              <h3>Spaceflight systems</h3>
-              <p>Spaceflight combines extreme constraints with ambitious engineering. That fascination inspired
-                BeyondSpaceNews and continues to shape how I think about reliability, telemetry and complex systems.</p>
-            </div>
-          </div>
-          <div class="capability"><span class="index">03</span>
-            <div>
-              <h3>Precision products</h3>
-              <p>I’m drawn to consumer hardware where motors, airflow, power electronics, sensors and industrial design
-                are resolved into products that feel simple in use.</p>
-            </div>
-          </div>
-          <div class="capability"><span class="index">04</span>
-            <div>
-              <h3>Engineering mindset</h3>
-              <p>I move comfortably between hardware and software, learn unfamiliar tools fast and treat every
-                responsibility—large or small—as a chance to make the outcome more reliable and efficient.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact shell" id="contact">
-      <div class="contact-panel reveal">
-        <div class="kicker">Contact / Start a conversation</div>
-        <h2>Have a useful thing worth building?</h2>
-        <div class="contact-actions"><a href="mailto:ivan@ivanbegonja.com">ivan@ivanbegonja.com ↗</a><a
-            href="https://github.com/Sirius3615" target="_blank" rel="noreferrer">GitHub</a><a
-            href="https://www.linkedin.com/in/ivan-begonja-b820091aa" target="_blank" rel="noreferrer">LinkedIn</a><a
-            href="https://x.com/IvanB_001" target="_blank" rel="noreferrer">X / Twitter</a></div>
-      </div>
-      <footer class="footer"><span>© <span data-year></span> Ivan Begonja</span><span>Designed around circuits, built
-          for people</span><span>Zadar, Croatia / 44.1194° N</span></footer>
-    </section>
-  </main>
+  <section id="contact" class="night end">
+    <div><h2>Have a useful thing worth building?</h2><a class="mail" href="mailto:ivan@ivanbegonja.com">ivan@ivanbegonja.com</a></div>
+    <footer><span>© <span data-year>2026</span> Ivan Begonja, Zadar, Croatia</span><ul><li><a href="https://github.com/Sirius3615" target="_blank" rel="noreferrer">GitHub</a></li><li><a href="https://www.linkedin.com/in/ivan-begonja-b820091aa" target="_blank" rel="noreferrer">LinkedIn</a></li><li><a href="https://x.com/IvanB_001" target="_blank" rel="noreferrer">X</a></li></ul></footer>
+  </section>
+</main>
+<script type="module" src="/js/film.js?v=20261225" onerror="document.documentElement.classList.add('nogl')"></script>
 </body>
-
 </html>

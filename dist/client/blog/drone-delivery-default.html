@@ -3,16 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#e9e7df">
+  <meta name="theme-color" content="#deddda">
   <meta name="description" content="Ivan Begonja on why drones should become the default delivery method for lightweight parcels and automated grocery orders.">
   <meta property="og:title" content="Drone delivery should become boring infrastructure">
   <meta property="og:description" content="For lightweight parcels and groceries, the default journey should be direct and automated.">
   <meta property="og:type" content="article">
-  <meta property="og:image" content="https://ivanb.eu/assets/og-blog.png">
+  <meta property="og:image" content="https://ivanbegonja.com/assets/og-blog.png">
   <meta name="twitter:card" content="summary_large_image">
   <title>Drone delivery should become boring infrastructure — Ivan Begonja</title>
-  <link rel="stylesheet" href="/css/site.css">
-  <script src="/js/site.js" defer></script>
+  <link rel="stylesheet" href="/css/site.css?v=20261225">
+  <script src="/js/site.js?v=20261225" defer></script>
+  <script src="/js/ideas.js?v=20261225" defer></script>
 </head>
 <body>
   <div class="reading-progress" data-reading-progress aria-hidden="true"></div>
@@ -21,20 +22,12 @@
 
   <main id="article">
     <article>
-      <header class="article-hero">
-        <div class="shell">
-          <div class="article-breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Ideas</a><span>/</span><span>Autonomous logistics</span></div>
-          <div class="article-header-grid">
-            <div class="article-index">Field note<br>004 / 005</div>
-            <div class="article-heading">
-              <h1>Drone delivery should become boring infrastructure</h1>
-              <p class="article-deck">For lightweight parcels and groceries, moving a van through a city is often an oversized answer. A direct, automated flight could save time, energy and cost—if we design the whole logistics system around it.</p>
-              <div class="article-meta"><span><strong>Topic</strong> / Autonomous logistics</span><span><strong>Published</strong> / 23 Jul 2026</span><span><strong>Reading time</strong> / 7 minutes</span></div>
-            </div>
-          </div>
-        </div>
+      <header class="play play-drone" data-idea="drone">
+        <h1>Drone delivery should become boring infrastructure</h1>
+        <div class="play-stage"><canvas role="img" aria-label="A city plan with a delivery van following the streets and a drone flying straight"></canvas></div>
+        <div class="play-bar"><p class="play-say" data-say aria-live="polite">Click anywhere in the city to order.</p><div class="play-ctl"><label for="i-weight">Your parcel</label><input id="i-weight" name="weight" type="range" min="0.2" max="12" step="0.1" value="1"><output for="i-weight"></output><label for="i-parcels">On the van</label><input id="i-parcels" name="parcels" type="range" min="1" max="60" step="1" value="12"><output for="i-parcels"></output></div></div>
       </header>
-      <div class="article-signal" aria-hidden="true"></div>
+      <div class="play-intro shell"><p class="article-deck">For lightweight parcels and groceries, moving a van through a city is often an oversized answer. A direct, automated flight could save time, energy and cost—if we design the whole logistics system around it.</p><div class="article-meta"><span>Autonomous logistics</span><span>23 Jul 2026</span><span>7 minutes</span></div><p class="play-note">An invented city and round numbers: van 25 km/h, 90 seconds per stop and 250 Wh/km, shared between its parcels. Drone 60 km/h, 25 Wh/km there and back, up to 3 kg.</p></div>
 
       <div class="article-layout shell">
         <aside class="article-rail"><div class="article-rail-inner"><span class="article-rail-title">On this signal</span><nav aria-label="Article sections"><a href="#default">A better default</a><a href="#system">Automate the system</a><a href="#groceries">Groceries fit</a><a href="#city">Fit the city</a><a href="#trust">Earn trust</a></nav></div></aside>

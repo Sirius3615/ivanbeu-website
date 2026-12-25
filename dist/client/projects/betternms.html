@@ -3,45 +3,43 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#e9e7df">
+  <meta name="theme-color" content="#0d0d0e">
   <meta name="description" content="BetterNMS case study — a high-performance self-hosted network telemetry, physical DCIM and IT asset intelligence platform by Ivan Begonja.">
   <title>BetterNMS — Ivan Begonja</title>
-  <link rel="stylesheet" href="/projects/styling.css">
-  <script src="/js/site.js" defer></script>
+  <link rel="stylesheet" href="/projects/styling.css?v=20261225">
+  <script src="/js/site.js?v=20261225" defer></script><script src="/js/case-nms.js?v=20261225" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#case-content">Skip to case study</a>
   <header class="site-header">
     <nav class="case-nav case-shell">
-      <a class="back-link" href="/#work">Selected work</a>
+      <a class="back-link" href="/#work">All work</a>
       <a class="brand" href="/"><span class="brand-mark">IB</span><span>Ivan Begonja</span></a>
       <a class="external-link" href="https://betternms.netlify.app" target="_blank" rel="noreferrer">Live project</a>
     </nav>
   </header>
 
   <main id="case-content">
-    <header class="case-hero case-shell">
-      <div class="case-id">
-        <span class="kicker">Case study / 02</span>
-        <span class="status">Network telemetry &amp; DCIM · Live</span>
+    <header class="case-hero rack-hero case-shell">
+      <div class="rack-text"><h1>Better<br>NMS</h1>
+        <p class="lead">Network monitoring you host yourself. Every device, port, cable and rack in one place, for the engineer who gets the call at 3 a.m.</p>
+        <div class="rack-info" data-rack-info aria-live="polite"><b>Rack DC1-A03</b><span>Point at a port or a cable to trace it.</span><span>37 of 42 units in use. Sample data.</span></div>
+        <dl class="spec"><div><dt>Scope</dt><dd>Telemetry engine, racks, asset ledger and interface</dd></div><div><dt>Role</dt><dd>Product design and full-stack development</dd></div><div><dt>Period</dt><dd>2026—Present</dd></div><div><dt>Status</dt><dd>Live, commercial platform</dd></div></dl>
       </div>
-      <div class="case-title-grid">
-        <div class="case-title">
-          <div class="eyebrow">Enterprise Telemetry &amp; Physical DCIM</div>
-          <h1>Better<br>NMS</h1>
-          <p class="lead">A self-hosted network management system, physical DCIM and IT asset intelligence platform engineered for engineers at 3 A.M.—delivering high-frequency telemetry without complex cluster dependencies.</p>
-        </div>
-        <dl class="spec">
-          <div><dt>Scope</dt><dd>Full-stack telemetry engine, DCIM, asset ledger &amp; UI</dd></div>
-          <div><dt>Role</dt><dd>Product design and full-stack development</dd></div>
-          <div><dt>Period</dt><dd>2026—Present</dd></div>
-          <div><dt>Status</dt><dd>Live / commercial platform</dd></div>
-        </dl>
-      </div>
-      <div class="case-cover case-cover--natural" data-label="BetterNMS / Console overview">
-        <img src="/assets/betternms/overview.png" alt="BetterNMS console overview showing real-time network telemetry, device inventory and status metrics">
-      </div>
+      <div class="rack" data-rack></div>
     </header>
+    <section class="case-shell stat-band" aria-label="Tested scale">
+      <div class="stat"><strong>691</strong><span>devices on a single server</span></div>
+      <div class="stat"><strong>10,200</strong><span>ports watched</span></div>
+      <div class="stat"><strong>10,800</strong><span>sensors read</span></div>
+      <div class="stat"><strong>60 MB</strong><span>of memory, roughly, to do it</span></div>
+    </section>
+    <section class="case-shell outage" data-outage>
+      <h2>Pull a plug.</h2>
+      <p class="lede">When one switch fails, everything behind it goes quiet too. Press any switch to unplug it, and see what lands in the inbox.</p>
+      <div class="net"><div class="net-map"></div><div class="net-out" aria-live="polite"><p class="net-calm"><b>All quiet</b>52 devices, all answering.</p></div></div>
+      <p class="compare-note">A small sample network running in this page. BetterNMS works out the same relationships from the links it discovers between devices.</p>
+    </section>
 
     <div class="case-body case-shell">
       <aside class="case-aside">
@@ -58,7 +56,7 @@
         <section class="case-section" id="brief">
           <div class="case-section-head"><span>01</span><h2>Network consoles should calm an engineer during an outage, not add cognitive overload.</h2></div>
           <p class="lede">Traditional network management systems like LibreNMS, Zabbix or PRTG are capable, but their operational footprint is substantial: PHP runtimes, Python poller daemons, Redis queues, RRD flat files or heavyweight Windows VMs.</p>
-          <p>During a critical outage at 3 A.M., engineers don’t need walls of uncalibrated widgets, nested configuration tabs, or interpolated data pretending a silent link is healthy. BetterNMS was designed from scratch as a single Go binary backed by normalized PostgreSQL: honest empty states, instant optical levels, and zero cluster dependencies.</p>
+          <p>During a critical outage at 3 A.M., engineers don’t need walls of widgets, nested configuration tabs, or invented data that makes a silent link look healthy. BetterNMS was designed from scratch as a single Go binary backed by normalized PostgreSQL: honest empty states, instant optical levels, and zero cluster dependencies.</p>
           <div class="role-grid">
             <div class="role-card"><span class="mini-label">Clarity</span><h3>3 A.M. legibility</h3><p>High-contrast layout organized for engineers under pressure. No micro-graphs or guessing link states.</p></div>
             <div class="role-card"><span class="mini-label">Efficiency</span><h3>Zero-queue engine</h3><p>One compiled Go binary handles SNMP/ICMP polling, topological correlation and API delivery in ~60MB RAM.</p></div>
@@ -71,7 +69,7 @@
           <div class="case-section-head"><span>02</span><h2>High-frequency telemetry powered by a single binary and partitioned PostgreSQL.</h2></div>
           <p class="lede">BetterNMS eliminates external message brokers, time-series database daemons and client-side polling agents. Everything runs within a single statically compiled Go runtime.</p>
           <p>The poller executes concurrent goroutines for SNMP v2c/v3 walks and ICMP sweeps without latency stalls. 64-bit <code>ifXTable</code> counters are converted in flight to throughput rate graphs (bps/pps), errors, and discards. Metrics stream directly into partitioned PostgreSQL tables with automated 3-tier rollups (5-minute raw, hourly, and daily aggregates). Standard <code>psql</code> is a first-class querying interface.</p>
-          <figure class="case-feature-image">
+          <figure class="case-feature-image wide-shot">
             <img src="/assets/betternms/device-detail.png" alt="BetterNMS device interface and optical telemetry console" loading="lazy">
             <figcaption>Device telemetry view / 64-bit rate counters, SFP/QSFP optical DDM diagnostics &amp; operator notes</figcaption>
           </figure>
@@ -103,12 +101,12 @@
           <div class="case-section-head"><span>03</span><h2>Bridging the gap between network ports and physical datacenter reality.</h2></div>
           <p class="lede">Network topology does not live in a vacuum; it lives in racks, patches, floors, and offices. BetterNMS combines digital port metrics with physical DCIM and complete hardware custody.</p>
           <p>Datacenter teams can manage unit-by-unit 42U rack elevations with front/rear rail mounting, cage split, structured patch cabling, and printable to-scale Field Pack PDFs for field technicians. In-browser document viewers render attached CAD drawings, fiber OTDR reports, photos, PDFs, and <code>.xlsx</code> spreadsheets directly on the cabinet page with content-addressed storage.</p>
-          <figure class="case-feature-image">
+          <figure class="case-feature-image wide-shot">
             <img src="/assets/betternms/rack-elevation.png" alt="BetterNMS 42U rack elevation and patch lead workbench" loading="lazy">
             <figcaption>42U physical DCIM / rack elevation, faceplate diagrams &amp; structured patch lead workbench</figcaption>
           </figure>
           <p>Alongside core networking gear, a full IT asset lifecycle ledger registers non-networked hardware—laptops, MacBooks, phones, POS terminals, and barcode scanners. It tracks custody, EUR financial valuation, warranty lifespans, and generates executive Legal Handover Agreement PDFs with dual signature lines and accessories checklists.</p>
-          <figure class="case-feature-image">
+          <figure class="case-feature-image wide-shot">
             <img src="/assets/betternms/inventory.png" alt="BetterNMS IT asset inventory ledger and custody tracking" loading="lazy">
             <figcaption>IT asset lifecycle ledger / hardware inventory, custody tracking &amp; handover agreements</figcaption>
           </figure>
@@ -124,7 +122,7 @@
           <div class="case-section-head"><span>04</span><h2>Root-cause incident correlation and dedicated NOC wallboard displays.</h2></div>
           <p class="lede">When a distribution switch drops, engineers shouldn't drown under hundreds of secondary alert notifications. BetterNMS clusters cascading alarms into a single root-cause incident.</p>
           <p>Downstream alerts are grouped with clear topological context (e.g. <code>behind core-sw-01 (2 hops)</code>), allowing operators to acknowledge the entire outage cluster with a single click. For control rooms and 4K displays, a dedicated NOC Wallboard system offers 12 modular widgets—from dense reachability matrices to regional geographic cluster maps and optical environmental tracking.</p>
-          <figure class="case-feature-image">
+          <figure class="case-feature-image wide-shot">
             <img src="/assets/betternms/alerts.png" alt="BetterNMS incident response queue and correlated outages" loading="lazy">
             <figcaption>Incident response console / hop-based root cause clustering &amp; mass alert acknowledgment</figcaption>
           </figure>
@@ -137,7 +135,7 @@
     </div>
 
     <a class="next-project case-shell" href="/projects/unifesb.html">
-      <div><span>Next project / 03</span><h2>UNIfesb</h2></div><strong>→</strong>
+      <div><span>Next project</span><h2>UniFesb</h2></div><strong>→</strong>
     </a>
   </main>
 

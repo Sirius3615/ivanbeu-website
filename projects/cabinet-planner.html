@@ -3,42 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#e9e7df">
+  <meta name="theme-color" content="#0d0d0e">
   <meta name="description" content="Cabinet Planner case study — a browser-based 2D and 3D design tool that turns cabinet layouts into workshop-ready production data.">
   <title>Cabinet Planner — Ivan Begonja</title>
-  <link rel="stylesheet" href="/projects/styling.css">
-  <script src="/js/site.js" defer></script>
+  <link rel="stylesheet" href="/projects/styling.css?v=20261225">
+  <script src="/js/site.js?v=20261225" defer></script><script src="/js/case-cabinet.js?v=20261225" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#case-content">Skip to case study</a>
   <header class="site-header">
     <nav class="case-nav case-shell">
-      <a class="back-link" href="/#work">Selected work</a>
+      <a class="back-link" href="/#work">All work</a>
       <a class="brand" href="/"><span class="brand-mark">IB</span><span>Ivan Begonja</span></a>
       <a class="external-link" href="https://cabinets.ivanbegonja123.workers.dev/" target="_blank" rel="noreferrer">Open live app</a>
     </nav>
   </header>
 
   <main id="case-content">
-    <header class="case-hero case-shell">
-      <div class="case-id"><span class="kicker">Case study / 06</span><span class="status">Production planning · Live</span></div>
-      <div class="case-title-grid">
-        <div class="case-title">
-          <div class="eyebrow">From cabinet concept to workshop</div>
-          <h1>Cabinet<br>Planner</h1>
-          <p class="lead">A browser-based cabinet design workspace that connects precise 2D planning, interactive 3D visualization and production-ready manufacturing data.</p>
-        </div>
-        <dl class="spec">
-          <div><dt>Scope</dt><dd>Full-stack web app, 3D editor and manufacturing logic</dd></div>
-          <div><dt>Role</dt><dd>Product design and development</dd></div>
-          <div><dt>Period</dt><dd>2026—Present</dd></div>
-          <div><dt>Status</dt><dd>Live / active development</dd></div>
-        </dl>
+    <header class="case-hero cab-hero" data-cabinet>
+      <div class="cab-text"><h1>Cabinet<br>Planner</h1>
+        <p class="lead">Draw the cabinets in 2D, check them in 3D, and hand the workshop a cut list. All in the browser.</p>
+        <div class="cab-controls"><label for="cab-w">Width</label><input id="cab-w" name="w" type="range" min="300" max="1000" step="10" value="800"><output for="cab-w"></output><label for="cab-h">Height</label><input id="cab-h" name="h" type="range" min="400" max="900" step="10" value="720"><output for="cab-h"></output><label for="cab-d">Depth</label><input id="cab-d" name="d" type="range" min="300" max="650" step="10" value="560"><output for="cab-d"></output><label for="cab-s">Shelves</label><input id="cab-s" name="s" type="range" min="0" max="4" step="1" value="2"><output for="cab-s"></output></div>
+        <button type="button">Take it apart</button>
       </div>
-      <div class="case-cover case-cover--natural" data-label="Cabinet Planner / Interactive 3D editor">
-        <img src="/assets/cabinet-planner/editor-3d.jpg" alt="Cabinet Planner dark-mode 3D editor showing a multi-cabinet project, view controls and production tools">
-      </div>
+      <div class="cab-side"><div class="cab-stage" role="img" aria-label="A cabinet drawn in 3D. Drag to turn it."><div class="cab-world"></div></div>
+        <table class="cab-list"><thead><tr><th>Part</th><th>Pieces</th><th>Cut size</th></tr></thead><tbody></tbody></table><p class="cab-sum" aria-live="polite"></p></div>
     </header>
+    <section class="case-shell case-night">
+      <p class="lede">That is the idea in one cabinet: change a number and the drawing, the cut list and the edge banding follow. The real tool does it for whole kitchens.</p>
+      <dl class="spec"><div><dt>Scope</dt><dd>Full-stack web app, 3D editor and manufacturing logic</dd></div><div><dt>Role</dt><dd>Product design and development</dd></div><div><dt>Period</dt><dd>2025—Present</dd></div><div><dt>Status</dt><dd>Live / active development</dd></div></dl>
+      <figure class="night-shot"><img src="/assets/cabinet-planner/editor-3d.jpg" alt="Cabinet Planner dark-mode 3D editor showing a multi-cabinet project, view controls and production tools"></figure>
+    </section>
 
     <div class="case-body case-shell">
       <aside class="case-aside">
@@ -68,7 +63,7 @@
           <div class="case-section-head"><span>02</span><h2>One model, two ways to understand it.</h2></div>
           <p class="lede">The editor separates dimension-focused layout from spatial inspection without making the user rebuild the project for each view.</p>
           <p>The 2D workspace is optimized for placement and measurement. The 3D canvas uses the same cabinet definitions to render materials and proportions, with a view cube, multi-selection, cabinet visibility controls and standard camera orientations.</p>
-          <figure class="case-feature-image">
+          <figure class="case-feature-image wide-shot">
             <img src="/assets/cabinet-planner/workspace-2d.jpg" alt="Cabinet Planner 2D workspace showing a row of cabinet elevations, global settings and measuring controls" loading="lazy">
             <figcaption>2D elevation workspace / cabinet layout and global production settings</figcaption>
           </figure>
@@ -83,7 +78,7 @@
         <section class="case-section" id="production">
           <div class="case-section-head"><span>03</span><h2>Geometry becomes production data automatically.</h2></div>
           <p class="lede">The project summary turns a visual layout into the quantities a cabinet maker needs: parts, sheet area, edge banding, back panels, hardware and overall dimensions.</p>
-          <figure class="case-feature-image">
+          <figure class="case-feature-image wide-shot">
             <img src="/assets/cabinet-planner/project-summary.jpg" alt="Cabinet Planner project summary with total parts, material areas, edge-banding lengths and hardware estimates" loading="lazy">
             <figcaption>Live project summary / calculated materials, parts, banding and hardware</figcaption>
           </figure>
@@ -124,7 +119,7 @@
       </article>
     </div>
 
-    <a class="next-project case-shell" href="/projects/ssteh.html"><div><span>Next project / 07</span><h2>Ssteh</h2></div><strong>→</strong></a>
+    <a class="next-project case-shell" href="/projects/ssteh.html"><div><span>Next project</span><h2>Ssteh</h2></div><strong>→</strong></a>
   </main>
   <footer class="case-footer case-shell"><span>© <span data-year></span> Ivan Begonja</span><span>3D web / Production tooling / AI</span><a href="mailto:ivan@ivanbegonja.com">Get in touch</a></footer>
 </body>

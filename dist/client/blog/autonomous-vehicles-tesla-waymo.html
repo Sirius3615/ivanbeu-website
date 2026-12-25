@@ -3,16 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#e9e7df">
+  <meta name="theme-color" content="#deddda">
   <meta name="description" content="Ivan Begonja on why Tesla's fleet-learning approach is the better path to scalable autonomy—and why robotaxis still need sensor and system redundancy.">
   <meta property="og:title" content="Tesla has the better path to autonomy—but vision should not stand alone">
   <meta property="og:description" content="Fleet learning can scale the intelligence. Sensor and system redundancy can make it dependable.">
   <meta property="og:type" content="article">
-  <meta property="og:image" content="https://ivanb.eu/assets/og-blog.png">
+  <meta property="og:image" content="https://ivanbegonja.com/assets/og-blog.png">
   <meta name="twitter:card" content="summary_large_image">
   <title>Tesla has the better path to autonomy—but vision should not stand alone — Ivan Begonja</title>
-  <link rel="stylesheet" href="/css/site.css">
-  <script src="/js/site.js" defer></script>
+  <link rel="stylesheet" href="/css/site.css?v=20261225">
+  <script src="/js/site.js?v=20261225" defer></script>
+  <script src="/js/ideas.js?v=20261225" defer></script>
 </head>
 <body>
   <div class="reading-progress" data-reading-progress aria-hidden="true"></div>
@@ -21,20 +22,12 @@
 
   <main id="article">
     <article>
-      <header class="article-hero">
-        <div class="shell">
-          <div class="article-breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Ideas</a><span>/</span><span>Autonomous vehicles</span></div>
-          <div class="article-header-grid">
-            <div class="article-index">Field note<br>005 / 005</div>
-            <div class="article-heading">
-              <h1>Tesla has the better path to autonomy—but vision should not stand alone</h1>
-              <p class="article-deck">Tesla’s camera-first, fleet-learning approach has the stronger chance of making autonomous driving general and affordable. To deserve control of a robotaxi, it should be paired with genuinely independent ways to perceive failure.</p>
-              <div class="article-meta"><span><strong>Topic</strong> / Autonomous vehicles</span><span><strong>Published</strong> / 23 Jul 2026</span><span><strong>Reading time</strong> / 9 minutes</span></div>
-            </div>
-          </div>
-        </div>
+      <header class="play play-drive" data-idea="drive">
+        <h1>Tesla has the better path to autonomy&#8288;—&#8288;but vision should not stand alone</h1>
+        <div class="play-stage"><canvas role="img" aria-label="A foggy road seen from the driver’s seat, with a stopped lorry ahead"></canvas></div>
+        <div class="play-bar"><p class="play-say" data-say aria-live="polite"></p><div class="play-ctl"><label for="i-fog">Camera sees</label><input id="i-fog" name="fog" type="range" min="15" max="150" step="1" value="32"><output for="i-fog"></output></div><div class="play-tog"><button type="button" name="radar" aria-pressed="false">Radar</button><button type="button" name="slow" aria-pressed="false">Slow down when blind</button></div></div>
       </header>
-      <div class="article-signal" aria-hidden="true"></div>
+      <div class="play-intro shell"><p class="article-deck">Tesla’s camera-first, fleet-learning approach has the stronger chance of making autonomous driving general and affordable. To deserve control of a robotaxi, it should be paired with genuinely independent ways to perceive failure.</p><div class="article-meta"><span>Autonomous vehicles</span><span>23 Jul 2026</span><span>9 minutes</span></div><p class="play-note">A simple stopping model: 80 km/h, 0.4 seconds to react and hard braking on a dry road. Radar here sees 150 metres in any weather, which is optimistic but fair to the point.</p></div>
 
       <div class="article-layout shell">
         <aside class="article-rail"><div class="article-rail-inner"><span class="article-rail-title">On this signal</span><nav aria-label="Article sections"><a href="#two-paths">Two paths</a><a href="#tesla-scales">Why Tesla scales</a><a href="#waymo-right">What Waymo gets right</a><a href="#second-view">A second view</a><a href="#redundancy">Real redundancy</a><a href="#synthesis">The system I want</a></nav></div></aside>

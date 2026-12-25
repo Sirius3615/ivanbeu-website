@@ -3,30 +3,42 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#e9e7df">
+  <meta name="theme-color" content="#0d0d0e">
   <meta name="description" content="TransitWatch case study — a native iOS live bus companion for Split, with real-time tracking, stop departures, trip planning and Live Activities.">
   <title>TransitWatch — Ivan Begonja</title>
-  <link rel="stylesheet" href="/projects/styling.css">
-  <script src="/js/site.js" defer></script>
+  <link rel="stylesheet" href="/projects/styling.css?v=20261225">
+  <script src="/js/site.js?v=20261225" defer></script>
+  <script src="/js/split-buses.js?v=20261225" defer></script>
+  <script src="/js/case-transit.js?v=20261225" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#case-content">Skip to case study</a>
-  <header class="site-header"><nav class="case-nav case-shell"><a class="back-link" href="/#work">Selected work</a><a class="brand" href="/"><span class="brand-mark">IB</span><span>Ivan Begonja</span></a><span class="status">Native iOS / Active</span></nav></header>
+  <header class="site-header"><nav class="case-nav case-shell"><a class="back-link" href="/#work">All work</a><a class="brand" href="/"><span class="brand-mark">IB</span><span>Ivan Begonja</span></a><span class="status">Native iOS / Active</span></nav></header>
   <main id="case-content">
-    <header class="case-hero case-shell">
-      <div class="case-id"><span class="kicker">Case study / 01</span><span class="status">Live transit companion · Active project</span></div>
-      <div class="case-title-grid">
-        <div class="case-title"><div class="eyebrow">Real-time buses for Split</div><h1>Transit<br>Watch</h1><p class="lead">Every Promet bus in Split on one live map, with departures you can trust, a trip planner that reads the timetable and a ride that follows you onto the Lock Screen.</p></div>
-        <dl class="spec"><div><dt>Scope</dt><dd>Native iOS, data pipeline, routing and Live Activities</dd></div><div><dt>Role</dt><dd>Product design and development</dd></div><div><dt>Period</dt><dd>2026—Present</dd></div><div><dt>Status</dt><dd>Active development</dd></div></dl>
-      </div>
-      <div class="case-cover" data-label="TransitWatch / Native iOS experience">
-        <div class="app-collage" aria-label="Three angled TransitWatch screens showing stop departures, the live map and the trip planner">
-          <div class="app-shot app-shot--schedule"><img src="/assets/transitwatch/stop.jpg" alt="TransitWatch stop sheet with live, cancelled and planned departures"></div>
-          <div class="app-shot app-shot--home"><img src="/assets/transitwatch/map.jpg" alt="TransitWatch live satellite map of Split with buses on their routes"></div>
-          <div class="app-shot app-shot--canteens"><img src="/assets/transitwatch/trip.jpg" alt="TransitWatch trip planner comparing two connections to Žnjan"></div>
-        </div>
+    <header class="case-hero city" data-city>
+      <div class="city-pic"><img class="w night" src="/assets/transitwatch/split-w-night.webp" alt="3D model of Split seen from the sea, from Marjan hill to the eastern neighbourhoods" loading="lazy"><img class="w day" src="/assets/transitwatch/split-w-day.webp" alt="" loading="lazy"><img class="p night" src="/assets/transitwatch/split-p-night.webp" alt="3D model of Split seen from the sea, from Marjan hill to the eastern neighbourhoods" loading="lazy"><img class="p day" src="/assets/transitwatch/split-p-day.webp" alt="" loading="lazy"></div>
+      <canvas aria-hidden="true"></canvas><p class="city-tip" hidden></p>
+      <div class="city-head"><h1>TransitWatch</h1></div>
+      <div class="city-bar">
+        <p class="city-lead">Every Promet bus in Split on one live map, with departures you can trust and a ride that follows you onto the Lock Screen.</p>
+        <p class="city-clock" aria-hidden="true">--:--</p>
+        <p class="city-note">The day's buses, by the timetable</p>
+        <button type="button">Pause</button>
+        <div class="city-day-line"><canvas class="city-hist" aria-hidden="true"></canvas><input type="range" min="0" max="1439" step="1" value="480" aria-label="Time of day in Split"></div>
       </div>
     </header>
+    <section class="case-shell case-night">
+      <p class="lede">This is the app's own 3D model of the city with the real timetable running on it: 64 lines and 2,376 trips across weekdays, Saturdays and Sundays. Drag through the day, or point at a bus to see where it is going. In the app, live GPS replaces the timetable.</p>
+      <dl class="spec"><div><dt>Scope</dt><dd>Native iOS, data pipeline, routing and Live Activities</dd></div><div><dt>Role</dt><dd>Product design and development</dd></div><div><dt>Period</dt><dd>2026—Present</dd></div><div><dt>Status</dt><dd>Active development</dd></div></dl>
+      <div class="phone-row" aria-label="TransitWatch screens">
+        <img src="/assets/transitwatch/lines.jpg?v=20261225" alt="List of lines with live buses and alerts" loading="lazy">
+        <img src="/assets/transitwatch/stop.jpg?v=20261225" alt="Stop sheet with live, cancelled and planned departures" loading="lazy">
+        <img src="/assets/transitwatch/map.jpg?v=20261225" alt="Live satellite map of Split with buses on their routes" loading="lazy">
+        <img src="/assets/transitwatch/trip.jpg?v=20261225" alt="Trip planner comparing two connections to Žnjan" loading="lazy">
+        <img src="/assets/transitwatch/bus.jpg?v=20261225" alt="Live card for a line 9 bus with its delay and next stops" loading="lazy">
+      </div>
+      <p class="credit">Map data © OpenStreetMap contributors. Timetable: Promet Split.</p>
+    </section>
     <div class="case-body case-shell">
       <aside class="case-aside"><span class="mini-label">On this page</span><ol><li><a href="#brief">The problem <span>01</span></a></li><li><a href="#system">Data &amp; architecture <span>02</span></a></li><li><a href="#planner">Trip planning <span>03</span></a></li><li><a href="#experience">On the ride <span>04</span></a></li><li><a href="#compare">Compared <span>05</span></a></li></ol></aside>
       <article class="case-content">
@@ -41,7 +53,7 @@
             <div class="role-card"><span class="mini-label">Tickets</span><h3>Account and passes</h3><p>Sign in to see the e-wallet balance and current tickets, with a QR pass that updates when the driver scans it.</p></div>
           </div>
           <p>The map switches between satellite imagery and a 3D terrain view with buildings in relief, where each line is drawn along the streets it actually uses.</p>
-          <div class="screen-pair" aria-label="TransitWatch map in satellite and terrain views"><figure><img src="/assets/transitwatch/map.jpg" alt="TransitWatch satellite map of Split with live buses on every line" loading="lazy"></figure><figure><img src="/assets/transitwatch/terrain.jpg" alt="TransitWatch 3D terrain map of central Split with buildings, routes and live buses" loading="lazy"></figure></div>
+          <div class="screen-pair" aria-label="TransitWatch map in satellite and terrain views"><figure><img src="/assets/transitwatch/map.jpg?v=20261225" alt="TransitWatch satellite map of Split with live buses on every line" loading="lazy"></figure><figure><img src="/assets/transitwatch/terrain.jpg?v=20261225" alt="TransitWatch 3D terrain map of central Split with buildings, routes and live buses" loading="lazy"></figure></div>
         </section>
         <section class="case-section" id="system">
           <div class="case-section-head"><span>02</span><h2>Public data, cleaned up until it matches the street.</h2></div>
@@ -65,7 +77,6 @@
           <div class="case-section-head"><span>04</span><h2>The ride continues on the Lock Screen.</h2></div>
           <p class="lede">Most of a bus journey happens with the phone in a pocket. Live Activities keep the important part visible without opening the app.</p>
           <p>Follow a bus and the Lock Screen and Dynamic Island show a small stop map that counts down to it. Once you board, the activity switches to riding mode and tells you when to get off, with alerts only for the stop you chose. At street zoom, each bus is drawn as a small model in Promet’s white and yellow livery, and stops appear as shelters facing the road.</p>
-          <div class="screen-pair" aria-label="Additional TransitWatch interface screens"><figure><img src="/assets/transitwatch/bus.jpg" alt="TransitWatch live bus card for line 9 with its delay, next stops and an I’m on this bus button" loading="lazy"></figure><figure><img src="/assets/transitwatch/lines.jpg" alt="TransitWatch list of lines with live buses and cancellation alerts" loading="lazy"></figure></div>
           <div class="outcome-grid"><div class="outcome-card"><span class="mini-label">Design principle</span><h3>Honest over optimistic</h3><p>The app says when it does not know. A cancelled or untracked bus is labelled, not hidden behind a countdown.</p></div><div class="outcome-card"><span class="mini-label">Current state</span><h3>Active development</h3><p>The planner, Live Activities and ticketing are still being refined on real rides around Split.</p></div></div>
         </section>
         <section class="case-section" id="compare">
@@ -76,16 +87,16 @@
             <div class="compare-label">Official Promet Split app</div>
             <div class="compare-label compare-label--ours">TransitWatch</div>
             <figure><img src="/assets/transitwatch/official-home.jpg" alt="Official Promet Split app home screen with menu tiles" loading="lazy"><figcaption>Home / menu tiles</figcaption></figure>
-            <figure class="compare-ours"><img src="/assets/transitwatch/terrain.jpg" alt="TransitWatch home screen: a 3D live map with buses on their routes" loading="lazy"><figcaption>Home / live map of every bus</figcaption></figure>
+            <figure class="compare-ours"><img src="/assets/transitwatch/terrain.jpg?v=20261225" alt="TransitWatch home screen: a 3D live map with buses on their routes" loading="lazy"><figcaption>Home / live map of every bus</figcaption></figure>
             <figure><img src="/assets/transitwatch/official-stops.jpg" alt="Official Promet Split app map of nearby stops with a stop popup listing lines 012 and 021" loading="lazy"><figcaption>Stop / lines that serve it</figcaption></figure>
-            <figure class="compare-ours"><img src="/assets/transitwatch/stop.jpg" alt="TransitWatch stop sheet with live, cancelled and planned departures and countdowns" loading="lazy"><figcaption>Stop / live departures and countdowns</figcaption></figure>
+            <figure class="compare-ours"><img src="/assets/transitwatch/stop.jpg?v=20261225" alt="TransitWatch stop sheet with live, cancelled and planned departures and countdowns" loading="lazy"><figcaption>Stop / live departures and countdowns</figcaption></figure>
           </div>
           <p class="compare-note">Official screens are Promet’s own App Store screenshots, shown for comparison.</p>
           <div class="outcome-grid"><div class="outcome-card"><span class="mini-label">Starting point</span><h3>2.0 / 5 on the App Store</h3><p>The official Promet Split app averages 2.0 from 285 ratings on the Croatian App Store (December 2026).</p></div><div class="outcome-card"><span class="mini-label">The difference</span><h3>Built around the next bus</h3><p>Live positions, delays and cancellations come first, and the trip follows the rider onto the Lock Screen.</p></div></div>
         </section>
       </article>
     </div>
-    <a class="next-project case-shell" href="/projects/betternms.html"><div><span>Next project / 02</span><h2>BetterNMS</h2></div><strong>→</strong></a>
+    <a class="next-project case-shell" href="/projects/betternms.html"><div><span>Next project</span><h2>BetterNMS</h2></div><strong>→</strong></a>
   </main>
   <footer class="case-footer case-shell"><span>© <span data-year></span> Ivan Begonja</span><span>SwiftUI / Real-time / Public transport</span><a href="mailto:ivan@ivanbegonja.com">Get in touch</a></footer>
 </body>

@@ -3,16 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#e9e7df">
+  <meta name="theme-color" content="#deddda">
   <meta name="description" content="Ivan Begonja on why humanoid robotics is primarily a software and AI challenge—and why low cost, redundancy and human-focused safety matter.">
   <meta property="og:title" content="Humanoids are a software problem wearing a hardware body">
   <meta property="og:description" content="Why intelligence, redundancy and mass accessibility matter more than perfect hardware.">
   <meta property="og:type" content="article">
-  <meta property="og:image" content="https://ivanb.eu/assets/og-blog.png">
+  <meta property="og:image" content="https://ivanbegonja.com/assets/og-blog.png">
   <meta name="twitter:card" content="summary_large_image">
   <title>Humanoids are a software problem wearing a hardware body — Ivan Begonja</title>
-  <link rel="stylesheet" href="/css/site.css">
-  <script src="/js/site.js" defer></script>
+  <link rel="stylesheet" href="/css/site.css?v=20261225">
+  <script src="/js/site.js?v=20261225" defer></script>
+  <script src="/js/ideas.js?v=20261225" defer></script>
 </head>
 <body>
   <div class="reading-progress" data-reading-progress aria-hidden="true"></div>
@@ -27,20 +28,12 @@
 
   <main id="article">
     <article>
-      <header class="article-hero">
-        <div class="shell">
-          <div class="article-breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Ideas</a><span>/</span><span>Robotics</span></div>
-          <div class="article-header-grid">
-            <div class="article-index">Field note<br>001 / 005</div>
-            <div class="article-heading">
-              <h1>Humanoids are a software problem wearing a hardware body</h1>
-              <p class="article-deck">If we can make capable humanoid robots cheap enough to scale, they could become one of the most useful technologies we have ever built. The key will not be perfect mechanics. It will be the intelligence that makes imperfect mechanics work.</p>
-              <div class="article-meta"><span><strong>Topic</strong> / Robotics + AI</span><span><strong>Published</strong> / 23 Jul 2026</span><span><strong>Reading time</strong> / 8 minutes</span></div>
-            </div>
-          </div>
-        </div>
+      <header class="play play-robot" data-idea="robot">
+        <h1>Humanoids are a software problem wearing a hardware body</h1>
+        <div class="play-stage"><canvas role="img" aria-label="A robot seen from the side, keeping its balance"></canvas></div>
+        <div class="play-bar"><p class="play-say" data-say aria-live="polite">Click either side of the robot to push it. Then raise only the software.</p><div class="play-ctl"><label for="i-motors">Motors</label><input id="i-motors" name="motors" type="range" min="0" max="100" step="1" value="35"><span>weak to strong</span><label for="i-software">Software</label><input id="i-software" name="software" type="range" min="0" max="100" step="1" value="15"><span>slow to sharp</span></div><button type="button" name="push">Push</button></div>
       </header>
-      <div class="article-signal" aria-hidden="true"></div>
+      <div class="play-intro shell"><p class="article-deck">If we can make capable humanoid robots cheap enough to scale, they could become one of the most useful technologies we have ever built. The key will not be perfect mechanics. It will be the intelligence that makes imperfect mechanics work.</p><div class="article-meta"><span>Robotics + AI</span><span>23 Jul 2026</span><span>8 minutes</span></div><p class="play-note">A simple balance simulation: one body with ankles and steps. Motors set how fast and how far a foot can move, software sets the reaction time and how well it predicts where to step.</p></div>
 
       <div class="article-layout shell">
         <aside class="article-rail">

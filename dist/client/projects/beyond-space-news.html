@@ -1,18 +1,29 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#e9e7df"><meta name="description" content="BeyondSpaceNews case study — a Nuxt 3 space-information portal aggregating editorial, NASA, ISS and launch data."><title>BeyondSpaceNews — Ivan Begonja</title><link rel="stylesheet" href="/projects/styling.css"><script src="/js/site.js" defer></script></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0d0d0e"><meta name="description" content="BeyondSpaceNews case study — a Nuxt 3 space-information portal aggregating editorial, NASA, ISS and launch data."><title>BeyondSpaceNews — Ivan Begonja</title><link rel="stylesheet" href="/projects/styling.css?v=20261225"><script src="/js/site.js?v=20261225" defer></script><script src="/js/case-bsn.js?v=20261225" defer></script></head>
 <body>
   <a class="skip-link" href="#case-content">Skip to case study</a>
-  <header class="site-header"><nav class="case-nav case-shell"><a class="back-link" href="/#work">Selected work</a><a class="brand" href="/"><span class="brand-mark">IB</span><span>Ivan Begonja</span></a><a class="external-link" href="https://bsnnews.netlify.app" target="_blank" rel="noreferrer">Live archive</a></nav></header>
+  <header class="site-header"><nav class="case-nav case-shell"><a class="back-link" href="/#work">All work</a><a class="brand" href="/"><span class="brand-mark">IB</span><span>Ivan Begonja</span></a><a class="external-link" href="https://bsnnews.netlify.app" target="_blank" rel="noreferrer">Live archive</a></nav></header>
   <main id="case-content">
-    <header class="case-hero case-shell">
-      <div class="case-id"><span class="kicker">Case study / 05</span><span class="status">Space data portal · Archived in 2025</span></div>
-      <div class="case-title-grid">
-        <div class="case-title"><div class="eyebrow">Editorial + live space data</div><h1>Beyond<br>Space</h1><p class="lead">A consumer space-information hub combining news, NASA datasets, ISS tracking and launch intelligence in one responsive portal.</p></div>
-        <dl class="spec"><div><dt>Scope</dt><dd>Frontend, server APIs and data aggregation</dd></div><div><dt>Role</dt><dd>Product and full-stack development</dd></div><div><dt>Period</dt><dd>2021—2025</dd></div><div><dt>Status</dt><dd>Shut down / live archive available</dd></div></dl>
-      </div>
-      <div class="case-cover case-cover--natural" data-label="BeyondSpaceNews / Launch dashboard"><img src="/assets/beyond-space-news.jpg" alt="BeyondSpaceNews dark-mode launch dashboard with mission countdowns and launch vehicle photography"></div>
+    <header class="case-hero pad-hero" data-pad>
+      <h1><span>Beyond</span>SpaceNews</h1>
+      <div class="pad-stage"><canvas tabindex="0" role="img" aria-label="Seven rockets standing side by side at the same scale, from Electron at 18 metres to Starship at 124. Use the arrow keys to choose one."></canvas></div>
+      <div class="pad-bar"><p class="lead">Rocket launches, space news, NASA data and the space station, together on one site. I built it in 2021 and ran it for four years.</p>
+        <div class="pad-count"><p><span class="pad-tag">Go</span> <span class="pad-name">Falcon 9, 70 m</span></p><div class="tiles" aria-hidden="true"><span><b>00</b>Days</span><span><b>00</b>Hrs</span><span><b>00</b>Min</span><span><b>00</b>Sec</span></div></div>
+        <button type="button">Launch</button></div>
     </header>
+    <section class="case-shell case-night bsn-night">
+      <p class="lede">The countdown is the part people came for, so it is the part you can play with here. Pick a rocket, all drawn to the same scale, and press Launch.</p>
+      <dl class="spec"><div><dt>Scope</dt><dd>Frontend, server APIs and data aggregation</dd></div><div><dt>Role</dt><dd>Product and full-stack development</dd></div><div><dt>Period</dt><dd>2021—2025</dd></div><div><dt>Status</dt><dd>Shut down, archive still online</dd></div></dl>
+      <div class="bsn-shots"><figure><img src="/assets/bsn/home.jpg" alt="BeyondSpaceNews home page with the next launch, its countdown and three more launches below" loading="lazy"><figcaption>Home: the next launch first</figcaption></figure><figure><img src="/assets/bsn/starship.jpg" alt="Starship tracker with the next flight, launch site and status" loading="lazy"><figcaption>Starship tracker</figcaption></figure><figure><img src="/assets/bsn/events.jpg" alt="Upcoming events led by a spacewalk with a countdown" loading="lazy"><figcaption>Events: spacewalks, dockings, landings</figcaption></figure></div>
+    </section>
+    <section class="case-shell source" data-source>
+      <h2>Cut a source.</h2><p class="lede">Every page first looked for a saved copy, and only then asked the outside source. Switch things off and see what still reaches the reader.</p>
+      <div class="source-box"><div class="source-path"><div data-node="page"><b>Page</b><span>Nuxt</span></div><div data-node="route"><b>Server route</b><span>Nitro</span></div><div data-node="store"><b>Saved copy</b><span>Appwrite</span></div><div data-node="api"><b>Launch database</b><span>The Space Devs</span></div></div>
+        <div class="bsn-card" data-s="wait" aria-hidden="true"><div class="bsn-pic"><img src="/assets/bsn/card.jpg" alt="" loading="lazy"><em>Go</em></div><div class="bsn-text"><strong>Falcon 9 Block 5 | Starlink</strong><p>A batch of satellites for the Starlink constellation.</p><i></i><i></i><i></i></div><p class="bsn-none">No launches found</p></div>
+        <div class="source-ctl"><p class="source-say" aria-live="polite">Asking for the next launch.</p><div class="play-tog"><button type="button" data-cut="saved" data-on="Copy saved" data-off="No copy yet" aria-pressed="true">Copy saved</button><button type="button" data-cut="store" data-on="Appwrite on" data-off="Appwrite off" aria-pressed="true">Appwrite on</button><button type="button" data-cut="api" data-on="Database on" data-off="Database off" aria-pressed="true">Database on</button></div><button type="button" class="source-go">Load again</button></div></div>
+      <p class="compare-note">A simplified version of the real request, with a sample launch.</p>
+    </section>
 
     <div class="case-body case-shell">
       <aside class="case-aside"><span class="mini-label">On this page</span><ol><li><a href="#brief">The product <span>01</span></a></li><li><a href="#experience">Experience <span>02</span></a></li><li><a href="#system">Architecture <span>03</span></a></li><li><a href="#reflection">Lifecycle <span>04</span></a></li></ol></aside>
@@ -44,7 +55,6 @@
           <div class="case-section-head"><span>03</span><h2>A resilient data layer behind the magazine.</h2></div>
           <p class="lede">BeyondSpaceNews was not a static blog. Nuxt Nitro routes orchestrated several APIs, checked stored data first and returned normalized responses to the Vue interface.</p>
           <p>The common pattern was Appwrite-first: an endpoint attempted to read cached or curated documents, then fell back to an upstream API when data was missing or Appwrite was unavailable. Space Devs requests also passed through a separate caching server to work responsibly within upstream rate limits.</p>
-          <div class="system-map"><div class="system-map-label">Typical request flow / simplified</div><div class="system-flow"><div class="system-node">Nuxt 3 interface<small>Pages + components</small></div><div class="system-node">Nitro API routes<small>Normalize requests</small></div><div class="system-node">Appwrite + cache proxy<small>Stored data first</small></div><div class="system-node">Space APIs<small>Live fallback</small></div></div></div>
           <h3>Internal API surface</h3><ul class="stack-list"><li>/api/blog/all</li><li>/api/iss/position</li><li>/api/nasa/mars-weather</li><li>/api/vehicles/:id</li></ul>
           <h3>Technology and sources</h3><ul class="stack-list"><li>Nuxt 3</li><li>Vue 3</li><li>TypeScript</li><li>Tailwind CSS</li><li>Nitro</li><li>Appwrite</li><li>NASA APIs</li><li>Open Notify</li><li>Spaceflight News API</li><li>The Space Devs</li></ul>
         </section>
@@ -57,7 +67,7 @@
         </section>
       </article>
     </div>
-    <a class="next-project case-shell" href="/projects/cabinet-planner.html"><div><span>Next project / 06</span><h2>Cabinet Planner</h2></div><strong>→</strong></a>
+    <a class="next-project case-shell" href="/projects/cabinet-planner.html"><div><span>Next project</span><h2>Cabinet Planner</h2></div><strong>→</strong></a>
   </main>
   <footer class="case-footer case-shell"><span>© <span data-year></span> Ivan Begonja</span><span>Nuxt / APIs / Space data</span><a href="mailto:ivan@ivanbegonja.com">Get in touch</a></footer>
 </body>
