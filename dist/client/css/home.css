@@ -61,6 +61,7 @@ section h2{font-size:clamp(38px,6vw,92px);line-height:1;letter-spacing:-.05em;te
 .use figcaption{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;font-size:15px;opacity:.8}.key{display:inline-block;width:10px;height:10px;margin-right:7px;border-radius:2px;background:#121212}.key--we{opacity:.36}
 .layers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,3vw,56px);margin-top:clamp(36px,4.4vw,76px)}
 .layers h3{margin:0 0 8px;font-size:clamp(22px,1.8vw,30px);font-weight:500;letter-spacing:-.035em}.layers .dim{margin-top:14px}
+#ai{padding-top:0}
 .years{position:relative;margin-top:clamp(60px,7vw,120px);display:grid;gap:7px}.years a,.years .axis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
 .years .axis{margin-bottom:12px;font-size:clamp(15px,1.5vw,24px)}.years .axis span{padding-left:14px}
 .years a span{display:flex;align-items:center;min-height:clamp(44px,3.6vw,60px);padding:0 14px;border-radius:9px;background:#29292a;white-space:nowrap;transition:background .25s,color .25s}.years b{font-weight:500;font-size:clamp(15px,1.25vw,20px)}
