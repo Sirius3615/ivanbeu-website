@@ -18,7 +18,7 @@
   <title>Ivan Begonja — Electronics & Software</title>
   <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.css?v=20261225">
-  <link rel="stylesheet" href="/css/home.css?v=20261227b">
+  <link rel="stylesheet" href="/css/home.css?v=20261228">
   <link rel="modulepreload" href="/js/vendor/three.module.min.js">
   <script src="/js/site.js?v=20261225" defer></script>
 </head>
@@ -94,24 +94,32 @@
   </section>
 
   <section id="ai" class="night">
-    <h2>Skilled with AI</h2>
-    <div class="route">
-      <svg aria-hidden="true"></svg>
-      <div class="route-job"><span class="dim">The job</span><p>Build this feature across the whole app</p></div>
-      <div class="route-tools" role="group" aria-label="AI tools I work with">
-        <button type="button">Claude Code</button>
-        <button type="button">Codex</button>
-        <button type="button">ChatGPT</button>
-        <button type="button">Gemini</button>
-        <button type="button">Local model</button>
+    <h2>I direct agents and train models</h2>
+    <div class="run">
+      <div class="run-head">
+        <div><h3>One brief, eighteen agents</h3><p class="big">A real run on UniFesb, replayed from its commits. Seven agents built in parallel, seven reviewed their work, and four checked the merged app.</p></div>
+        <dl><div><dd data-agents>18</dd><dt>agents</dt></div><div><dd data-commits>46</dd><dt>commits</dt></div><div><dd>134</dd><dt>files changed</dt></div></dl>
       </div>
-      <div class="route-done"><span class="dim">The result</span><p>Checked by me, then shipped <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.6 4.6L19 7.6"/></svg></p></div>
-      <button type="button" class="route-pause" hidden>Pause</button>
+      <div class="run-chart" aria-hidden="true">
+        <svg></svg>
+        <div class="run-phases"><span style="left:0">Build</span><span style="left:48%">Review</span><span style="left:66%">Merge</span><span style="left:80%">Check</span></div>
+        <div class="run-lanes"></div>
+      </div>
+      <div class="run-bar"><button type="button">Replay</button><input type="range" min="0" max="1" step="0.001" value="1" aria-label="Position in the run"><span class="run-time">20:15</span></div>
+      <ol class="run-log" aria-hidden="true"></ol>
+    </div>
+    <div class="model">
+      <div><h3>A small model, trained for one job</h3><p class="big">I fine-tuned Qwen3.5 2B to answer students in Croatian and English by calling an app’s own tools. It fits on a phone.</p>
+        <ol><li><b>15,300 samples</b><span>All synthetic, no student data</span></li><li><b>LoRA fine-tune</b><span>Trained on the answers only</span></li><li><b>Held-out test</b><span>99 questions it never saw</span></li><li><b>1.3 GB</b><span>4-bit GGUF for llama.cpp</span></li></ol>
+        <a class="more" href="https://huggingface.co/Ivan011/UniFesb-Qwen3.5-2B-GGUF" target="_blank" rel="noreferrer">See the model on Hugging Face</a></div>
+      <div><dl><div class="score" style="--from:69;--to:99"><dt>Picks the right tool</dt><dd><span class="track"><i></i><b></b></span><span class="nums"><span class="dim">69%</span> 99%</span></dd></div><div class="score" style="--from:56;--to:96"><dt>Gets the facts right</dt><dd><span class="track"><i></i><b></b></span><span class="nums"><span class="dim">56%</span> 96%</span></dd></div><div class="score" style="--from:71;--to:93"><dt>Handles follow-up questions</dt><dd><span class="track"><i></i><b></b></span><span class="nums"><span class="dim">71%</span> 93%</span></dd></div></dl>
+        <p class="legend"><span><i class="key"></i>Stock model</span><span><i class="key key--on"></i>After my fine-tune</span></p></div>
     </div>
     <div class="layers">
-      <div><h3>AI workflows</h3><p>Planning, building and refining with AI, and choosing the right model for each job.</p></div>
-      <div><h3>Agents</h3><p>Assistants that use tools to complete a task, not just answer a question.</p><p class="dim">Used in UniFesb, Cabinet Planner</p></div>
-      <div><h3>Local models</h3><p>Running models on my own hardware when privacy or cost matters.</p></div>
+      <div><h3>Workflows</h3><p>A clear brief, parallel branches, a separate reviewer for each, then release tests on iPhone, iPad and Mac.</p></div>
+      <div><h3>Agents in products</h3><p>Assistants that act through an app’s own tools, with the user in control.</p><p class="dim">Used in UniFesb, Cabinet Planner</p></div>
+      <div><h3>Everyday tools</h3><p>The right one for each kind of work.</p><p class="dim">Claude Code, Codex, ChatGPT, Gemini</p></div>
+      <div><h3>Local models</h3><p>Private, offline and measured before I trust them.</p><p class="dim">Qwen, Gemma, llama.cpp, MLX, LoRA, GGUF</p></div>
     </div>
   </section>
 
@@ -140,7 +148,7 @@
     <footer><span>© <span data-year>2026</span> Ivan Begonja, Zadar, Croatia</span><ul><li><a href="https://github.com/Sirius3615" target="_blank" rel="noreferrer">GitHub</a></li><li><a href="https://www.linkedin.com/in/ivan-begonja-b820091aa" target="_blank" rel="noreferrer">LinkedIn</a></li><li><a href="https://x.com/IvanB_001" target="_blank" rel="noreferrer">X</a></li></ul></footer>
   </section>
 </main>
-<script type="module" src="/js/ai.js?v=20261227"></script>
+<script type="module" src="/js/ai.js?v=20261228"></script>
 <script type="module" src="/js/film.js?v=20261225" onerror="document.documentElement.classList.add('nogl')"></script>
 </body>
 </html>
