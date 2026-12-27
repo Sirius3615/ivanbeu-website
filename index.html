@@ -18,7 +18,7 @@
   <title>Ivan Begonja — Electronics & Software</title>
   <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.css?v=20261225">
-  <link rel="stylesheet" href="/css/home.css?v=20261227">
+  <link rel="stylesheet" href="/css/home.css?v=20261227b">
   <link rel="modulepreload" href="/js/vendor/three.module.min.js">
   <script src="/js/site.js?v=20261225" defer></script>
 </head>
@@ -95,10 +95,22 @@
 
   <section id="ai" class="night">
     <h2>Skilled with AI</h2>
+    <div class="route">
+      <svg aria-hidden="true"></svg>
+      <div class="route-job"><span class="dim">The job</span><p>Build this feature across the whole app</p></div>
+      <div class="route-tools" role="group" aria-label="AI tools I work with">
+        <button type="button">Claude Code</button>
+        <button type="button">Codex</button>
+        <button type="button">ChatGPT</button>
+        <button type="button">Gemini</button>
+        <button type="button">Local model</button>
+      </div>
+      <div class="route-done"><span class="dim">The result</span><p>Checked by me, then shipped <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.6 4.6L19 7.6"/></svg></p></div>
+      <button type="button" class="route-pause" hidden>Pause</button>
+    </div>
     <div class="layers">
-      <div><h3>AI workflows</h3><p>Making AI a practical part of how I plan, build and refine a project.</p></div>
+      <div><h3>AI workflows</h3><p>Planning, building and refining with AI, and choosing the right model for each job.</p></div>
       <div><h3>Agents</h3><p>Assistants that use tools to complete a task, not just answer a question.</p><p class="dim">Used in UniFesb, Cabinet Planner</p></div>
-      <div><h3>Tools</h3><p>Choosing the right assistant for the job.</p><p class="dim">Claude Code, Codex, ChatGPT, Gemini</p></div>
       <div><h3>Local models</h3><p>Running models on my own hardware when privacy or cost matters.</p></div>
     </div>
   </section>
@@ -128,6 +140,7 @@
     <footer><span>© <span data-year>2026</span> Ivan Begonja, Zadar, Croatia</span><ul><li><a href="https://github.com/Sirius3615" target="_blank" rel="noreferrer">GitHub</a></li><li><a href="https://www.linkedin.com/in/ivan-begonja-b820091aa" target="_blank" rel="noreferrer">LinkedIn</a></li><li><a href="https://x.com/IvanB_001" target="_blank" rel="noreferrer">X</a></li></ul></footer>
   </section>
 </main>
+<script type="module" src="/js/ai.js?v=20261227"></script>
 <script type="module" src="/js/film.js?v=20261225" onerror="document.documentElement.classList.add('nogl')"></script>
 </body>
 </html>

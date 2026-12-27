@@ -62,6 +62,24 @@ section h2{font-size:clamp(38px,6vw,92px);line-height:1;letter-spacing:-.05em;te
 .layers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,3vw,56px);margin-top:clamp(36px,4.4vw,76px)}
 .layers h3{margin:0 0 8px;font-size:clamp(22px,1.8vw,30px);font-weight:500;letter-spacing:-.035em}.layers .dim{margin-top:14px}
 #ai{padding-top:0}
+/* AI diagram: job, tools, result, joined by traces that js/ai.js draws */
+.route{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,1.15fr);column-gap:clamp(130px,14vw,250px);align-items:center;margin-top:clamp(36px,4.4vw,76px);padding-bottom:58px}
+.route>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.route .trace{fill:none;stroke:#3a3a3b;stroke-width:1.5;stroke-linejoin:round}.route .pad{fill:#0d0d0e;stroke:#5a5a5b;stroke-width:1.5}
+.route .lit .trace{stroke:#f3f2ef;stroke-width:2;opacity:0}.route .lit .trace.on{opacity:1}
+.route-job,.route-done{padding:clamp(18px,1.5vw,26px);border-radius:14px;background:#1b1b1c;box-shadow:inset 0 0 0 1.5px transparent;transition:box-shadow .4s}
+.route-job p,.route-done p{margin-top:8px;min-height:2.4em;font-size:clamp(20px,1.6vw,27px);line-height:1.2;letter-spacing:-.025em;text-wrap:pretty}
+.route-done.on{box-shadow:inset 0 0 0 1.5px #f3f2ef}
+.route-done p{transition:opacity .4s}.route.ready .route-done:not(.on) p{opacity:.5}
+.route-done p svg{display:inline-block;width:1.05em;height:1.05em;vertical-align:-.16em;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.route-done path{stroke-dasharray:21}.route.ready .route-done:not(.on) path{stroke-dashoffset:21}.route-done.on path{transition:stroke-dashoffset .45s .12s ease-out}
+.route-tools{display:grid;gap:10px}
+.route button{font:inherit;color:inherit;border:0;cursor:pointer}
+.route-tools button{min-height:clamp(48px,3.8vw,62px);padding:0 18px;border-radius:9px;text-align:left;font-weight:500;font-size:clamp(17px,1.35vw,22px);letter-spacing:-.02em;background:linear-gradient(#f3f2ef,#f3f2ef) 0 0/0% 100% no-repeat #29292a;transition:background-size .5s cubic-bezier(.5,0,.2,1),background-color .25s,color .2s .12s}
+.route-tools button:hover{background-color:#3a3a3b}.route-tools button.on{background-size:100% 100%;color:#121212}
+.route .route-pause{position:absolute;right:0;bottom:0;min-height:44px;padding:0;background:none;opacity:.68}.route-pause:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+@media(min-width:1001px){#ai .layers{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1000px){.route{grid-template-columns:minmax(0,1fr);row-gap:26px;max-width:560px}.route-tools{margin:0 40px}.route-job p,.route-done p{min-height:0}.route-job p{min-height:2.4em}}
 .years{position:relative;margin-top:clamp(60px,7vw,120px);display:grid;gap:7px}.years a,.years .axis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
 .years .axis{margin-bottom:12px;font-size:clamp(15px,1.5vw,24px)}.years .axis span{padding-left:14px}
 .years a span{display:flex;align-items:center;min-height:clamp(44px,3.6vw,60px);padding:0 14px;border-radius:9px;background:#29292a;white-space:nowrap;transition:background .25s,color .25s}.years b{font-weight:500;font-size:clamp(15px,1.25vw,20px)}
@@ -79,4 +97,4 @@ section h2{font-size:clamp(38px,6vw,92px);line-height:1;letter-spacing:-.05em;te
 .end footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 30px}
 @media(max-width:1000px){.cards a:nth-child(n){grid-column:span 6}.layers,.about>div:last-child{grid-template-columns:repeat(2,minmax(0,1fr))}.use,.reads,.about>div:first-child{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.cards a:nth-child(n){grid-column:1/-1}.layers,.about>div:last-child{grid-template-columns:minmax(0,1fr)}.years .axis span{padding-left:0;font-size:14px}.years a span{padding:0 10px;overflow:visible}.years a span{position:relative}.years a .now b{position:absolute;right:calc(100% + 10px)}.years a span[style*='3/4'] b{position:absolute;left:calc(100% + 10px)}.years a .now b,.years a:hover .now b{color:#f3f2ef}}
-@media(prefers-reduced-motion:reduce){.pic img{transition:none}}
+@media(prefers-reduced-motion:reduce){.pic img,.route *{transition:none!important}}
