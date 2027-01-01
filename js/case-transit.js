@@ -2,11 +2,11 @@
 (() => {
   const root = document.querySelector('[data-city]'), D = window.SPLIT;
   if (!root || !D) return;
-  const $ = s => root.querySelector(s), cv = $('canvas'), c = cv.getContext('2d'), range = $('input'), hist = $('.city-hist'), hc = hist.getContext('2d');
+  const $ = s => root.querySelector(s), cv = $('canvas'), c = cv.getContext('2d');
   const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), sm = x => x * x * (3 - 2 * x);
   // the clock in Split, wherever the visitor is
   const parts = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Zagreb', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()).map(p => [p.type, p.value]));
-  const bit = parts.weekday === 'Sat' ? 2 : parts.weekday === 'Sun' ? 4 : 1, dayName = { 1: 'weekday', 2: 'Saturday', 4: 'Sunday' }[bit];
+  const bit = parts.weekday === 'Sat' ? 2 : parts.weekday === 'Sun' ? 4 : 1;
   // sunrise and sunset for Split today, in local minutes
   const now = new Date(), doy = Math.floor((now - new Date(now.getFullYear(), 0, 0)) / 864e5), dec = -.4093 * Math.cos(2 * Math.PI * (doy + 10) / 365), lat = 43.51 * Math.PI / 180;
   const half = Math.acos(cl(-Math.tan(lat) * Math.tan(dec), -1, 1)) * 720 / Math.PI, off = Math.round((new Date(now.toLocaleString('en-US', { timeZone: 'Europe/Zagreb' })) - new Date(now.toLocaleString('en-US', { timeZone: 'UTC' }))) / 6e4);
@@ -25,11 +25,10 @@
     return [d.p[j * 2] + (d.p[j * 2 + 2] - d.p[j * 2]) * u, d.p[j * 2 + 1] + (d.p[j * 2 + 3] - d.p[j * 2 + 1]) * u];
   };
   const out = t => { const r = []; for (const x of trips) for (const m of [t - x.t, t - x.t + 1440]) if (m >= x.a && m < x.b) r.push([x, m]); return r };
-  const busy = Array.from({ length: 144 }, (_, i) => out(i * 10 + 5).length), top = Math.max(...busy);
 
   let W, H, M, k, ox, oy, iw, ih, dpr, net = document.createElement('canvas'), dark = 1, on = true, hot = null, ptr = null;
   let t = +parts.hour * 60 + +parts.minute, play = !calm;
-  if (busy[Math.floor(t / 10)] < 8) t = 7 * 60 + 10;         // at night the streets are empty, so start with the morning
+  if (out(t).length < 8) t = 7 * 60 + 10;         // at night the streets are empty, so start with the morning
   const px = (x, z) => { const w = M[3] * x + M[11] * z + M[15]; if (w < 60) return null; return [((M[0] * x + M[8] * z + M[12]) / w * .5 + .5) * iw * k + ox, (.5 - (M[1] * x + M[9] * z + M[13]) / w * .5) * ih * k + oy] };
   const route = (g, d) => { g.beginPath(); let pen = false; for (let i = 0; i < d.p.length; i += 2) { const q = px(d.p[i], d.p[i + 1]); if (!q) { pen = false; continue } pen ? g.lineTo(...q) : g.moveTo(...q); pen = true } };
   const size = () => {
@@ -38,9 +37,8 @@
     for (const e of [cv, net]) { e.width = W * dpr; e.height = H * dpr }
     const g = net.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.lineJoin = 'round'; g.lineWidth = 1.3;
     D.lines.forEach(l => l.d.forEach(d => { g.strokeStyle = l.n; route(g, d); g.stroke() }));
-    const h = hist.getBoundingClientRect(); hist.width = h.width * dpr; hist.height = h.height * dpr;
   };
-  const clock = $('.city-clock'), note = $('.city-note'), btn = $('button'), tip = $('.city-tip');
+  const btn = $('button'), tip = $('.city-tip');
   const label = () => { btn.textContent = play ? 'Pause' : 'Play' };
   const draw = () => {
     const day = daylight(t); dark = 1 - day; root.style.setProperty('--day', day.toFixed(3)); document.body.classList.toggle('city-day', day > .5 && scrollY < root.offsetHeight - 60);
@@ -57,13 +55,8 @@
     }
     if (ptr) hot = near; if (hot && !L.some(e => e[0] === hot)) hot = null;
     tip.hidden = !hot; if (hot) { tip.textContent = `${hot.d.line.c} to ${hot.d.to}`; tip.style.transform = `translate(${cl(hot.q[0], 90, W - 90)}px,${hot.q[1] - 18}px) translate(-50%,-100%)` }
-    const mm = Math.floor(t) % 1440; clock.textContent = String(mm / 60 | 0).padStart(2, '0') + ':' + String(mm % 60).padStart(2, '0');
-    note.textContent = `${L.length} ${L.length === 1 ? 'bus' : 'buses'} out, by the ${dayName} timetable`; if (document.activeElement !== range || play) range.value = mm; range.setAttribute('aria-valuetext', `${clock.textContent}, ${L.length} buses`);
-    const w = hist.width, h = hist.height, s = w / 144; hc.clearRect(0, 0, w, h); hc.fillStyle = day > .5 ? '#121212' : '#f3f2ef';
-    busy.forEach((n, i) => { const y = Math.max(2 * dpr, n / top * h); hc.globalAlpha = i * 10 <= t ? 1 : .32; hc.fillRect(i * s, h - y, s * .62, y) });
   };
   let last = 0; const tick = n => { requestAnimationFrame(tick); const dt = Math.min(.05, (n - last) / 1000); last = n; if (!on || !W) return; if (play && !(hot && ptr)) t = (t + dt * 1.1) % 1440; else if (play) t = (t + dt * .25) % 1440; draw() };
-  range.addEventListener('input', () => { t = +range.value; play = false; label(); draw() });
   btn.addEventListener('click', () => { play = !play; label() });
   root.addEventListener('pointermove', e => { const r = cv.getBoundingClientRect(); ptr = e.target.closest('.city-bar') ? null : [e.clientX - r.left, e.clientY - r.top] });
   root.addEventListener('pointerdown', e => { const r = cv.getBoundingClientRect(); if (!e.target.closest('.city-bar')) ptr = [e.clientX - r.left, e.clientY - r.top] });
