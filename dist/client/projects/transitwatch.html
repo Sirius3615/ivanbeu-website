@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0d0d0e">
-  <meta name="description" content="TransitWatch case study — a native iOS live bus companion for Split, with real-time tracking, stop departures, trip planning and Live Activities.">
+  <meta name="description" content="TransitWatch case study — a native iOS app for live buses and trams in eight Croatian cities, with stop departures, trip planning and Live Activities.">
   <title>TransitWatch — Ivan Begonja</title>
   <link rel="stylesheet" href="/projects/styling.css?v=20270101b">
   <script src="/js/site.js?v=20261225" defer></script>
@@ -16,17 +16,17 @@
   <header class="site-header"><nav class="case-nav case-shell"><a class="back-link" href="/#work">All work</a><a class="brand" href="/"><span class="brand-mark">IB</span><span>Ivan Begonja</span></a><span class="status">Native iOS / Active</span></nav></header>
   <main id="case-content">
     <header class="case-hero city" data-city>
-      <div class="city-pic"><img class="w night" src="/assets/transitwatch/split-w-night.webp" alt="3D model of Split seen from the sea, from Marjan hill to the eastern neighbourhoods" loading="lazy"><img class="w day" src="/assets/transitwatch/split-w-day.webp" alt="" loading="lazy"><img class="p night" src="/assets/transitwatch/split-p-night.webp" alt="3D model of Split seen from the sea, from Marjan hill to the eastern neighbourhoods" loading="lazy"><img class="p day" src="/assets/transitwatch/split-p-day.webp" alt="" loading="lazy"></div>
+      <div class="city-pic"><img class="w night" src="/assets/transitwatch/split-w-night.webp" alt="3D model of Split seen from the sea, from Marjan hill to the eastern neighbourhoods"><img class="w day" src="/assets/transitwatch/split-w-day.webp" alt=""><img class="p night" src="/assets/transitwatch/split-p-night.webp" alt="3D model of Split seen from the sea, from Marjan hill to the eastern neighbourhoods"><img class="p day" src="/assets/transitwatch/split-p-day.webp" alt=""></div>
       <canvas aria-hidden="true"></canvas><p class="city-tip" hidden></p>
       <div class="city-head"><h1>TransitWatch</h1></div>
       <div class="city-bar">
-        <p class="city-lead">Every Promet bus in Split on one live map, with departures you can trust and a ride that follows you onto the Lock Screen.</p>
+        <p class="city-lead">Buses and trams in eight Croatian cities on one live map, with departures you can trust and a ride that follows you onto the Lock Screen.</p>
         <button type="button">Pause</button>
       </div>
     </header>
     <section class="case-shell case-night">
-      <p class="lede">This is the app's own 3D model of the city with the real timetable running on it: 64 lines and 2,376 trips across weekdays, Saturdays and Sundays. Point at a bus, or tap it, to see where it is going. In the app, live GPS replaces the timetable.</p>
-      <dl class="spec"><div><dt>Scope</dt><dd>Native iOS, data pipeline, routing and Live Activities</dd></div><div><dt>Role</dt><dd>Product design and development</dd></div><div><dt>Period</dt><dd>2026—Present</dd></div><div><dt>Status</dt><dd>Active development</dd></div></dl>
+      <p class="lede">This is a 3D model of Split, where the app began, with the real timetable running on it: 64 lines and 2,376 trips across weekdays, Saturdays and Sundays. Point at a bus, or tap it, to see where it is going. In the app, live GPS replaces the timetable.</p>
+      <dl class="spec"><div><dt>Scope</dt><dd>Native iOS, data pipeline, routing and Live Activities</dd></div><div><dt>Role</dt><dd>Product design and development</dd></div><div><dt>Period</dt><dd>2026—Present</dd></div><div><dt>Status</dt><dd>Getting ready for the App Store</dd></div></dl>
       <div class="phone-row" aria-label="TransitWatch screens">
         <img src="/assets/transitwatch/lines.jpg?v=20261225" alt="List of lines with live buses and alerts" loading="lazy">
         <img src="/assets/transitwatch/stop.jpg?v=20261225" alt="Stop sheet with live, cancelled and planned departures" loading="lazy">
@@ -42,27 +42,28 @@
         <section class="case-section" id="brief">
           <div class="case-section-head"><span>01</span><h2>Waiting for a bus should not mean guessing.</h2></div>
           <p class="lede">In Split, a printed timetable says when a bus should come. It does not say whether that bus is running late, already gone or cancelled today. TransitWatch answers the questions people actually ask at a stop.</p>
-          <p>The app combines Promet’s live fleet positions with the full published timetable. Every departure is labelled as live, planned or cancelled, and a planned bus without GPS is shown as exactly that instead of a confident countdown. Around 90 buses across city, suburban and island lines appear on one map in real time.</p>
+          <p>The app combines live vehicle positions with the full published timetable. Every departure is labelled as live, planned or cancelled, and a planned bus without GPS is shown as exactly that instead of a confident countdown. In Split alone, around 90 buses across city, suburban and island lines appear on one map in real time.</p>
+          <p>It started in Split and now also covers Zagreb, Rijeka, Pula, Zadar, Šibenik, Dubrovnik and Osijek, in Croatian and English. Osijek has timetables only, because it has no public live data.</p>
           <div class="role-grid">
             <div class="role-card"><span class="mini-label">Live map</span><h3>Every bus, on its road</h3><p>Buses move along road-matched route shapes, with heading arrows, line colours and a live count of what is running.</p></div>
             <div class="role-card"><span class="mini-label">Stops</span><h3>Honest departures</h3><p>Each stop mixes live and planned buses, flags cancellations and filters by line, a short walk from where you are.</p></div>
             <div class="role-card"><span class="mini-label">Lines</span><h3>The whole network</h3><p>All lines with frequency, live buses, alerts and both directions of travel, with loops modelled as loops.</p></div>
-            <div class="role-card"><span class="mini-label">Tickets</span><h3>Account and passes</h3><p>Sign in to see the e-wallet balance and current tickets, with a QR pass that updates when the driver scans it.</p></div>
+            <div class="role-card"><span class="mini-label">Every day</span><h3>The way home</h3><p>One tap or a word to Siri finds the way home, widgets show the next bus, and a message tells others when you arrive.</p></div>
           </div>
           <p>The map switches between satellite imagery and a 3D terrain view with buildings in relief, where each line is drawn along the streets it actually uses.</p>
           <div class="screen-pair" aria-label="TransitWatch map in satellite and terrain views"><figure><img src="/assets/transitwatch/map.jpg?v=20261225" alt="TransitWatch satellite map of Split with live buses on every line" loading="lazy"></figure><figure><img src="/assets/transitwatch/terrain.jpg?v=20261225" alt="TransitWatch 3D terrain map of central Split with buildings, routes and live buses" loading="lazy"></figure></div>
         </section>
         <section class="case-section" id="system">
           <div class="case-section-head"><span>02</span><h2>Public data, cleaned up until it matches the street.</h2></div>
-          <p class="lede">Open transit data is rarely ready to use as it is. A small Python toolchain bakes Promet’s GTFS feed into a compact network file that ships inside the app and works offline.</p>
-          <p>The feed has no direction IDs, so trips are grouped by their terminals, and a line counts as a loop when its two ends are less than 400 m apart. The coarse route shapes are map-matched onto real roads with Valhalla, which removed hundreds of false back-and-forth spurs. Live vehicle positions from the fleet API are then laid over this model and compared with the schedule to work out how late each bus is.</p>
-          <div class="system-map"><div class="system-map-label">Transit data flow / simplified</div><div class="system-flow"><div class="system-node">GTFS feed<small>Timetable + shapes</small></div><div class="system-node">Python bake<small>Directions + map matching</small></div><div class="system-node">Network model<small>Offline, in the app</small></div><div class="system-node">Fleet API<small>Live positions + delays</small></div></div></div>
+          <p class="lede">Open transit data is rarely ready to use as it is. A small Python toolchain bakes each city’s timetable into a compact network file that ships inside the app and works offline.</p>
+          <p>Every city needed its own clean-up. Split’s GTFS feed, for example, has no direction IDs, so trips are grouped by their terminals, and a line counts as a loop when its two ends are less than 400 m apart. The coarse route shapes are map-matched onto real roads with Valhalla, which removed hundreds of false back-and-forth spurs. Live vehicle positions are then laid over this model and compared with the schedule to work out how late each bus is. New timetables can reach the app without an App Store update.</p>
+          <div class="system-map"><div class="system-map-label">Transit data flow / simplified</div><div class="system-flow"><div class="system-node">Timetables<small>Times + route shapes</small></div><div class="system-node">Python bake<small>Directions + map matching</small></div><div class="system-node">Network model<small>Offline, in the app</small></div><div class="system-node">Live feeds<small>Positions + delays</small></div></div></div>
           <h3>Technology stack</h3><ul class="stack-list"><li>Swift</li><li>SwiftUI</li><li>MapKit</li><li>ActivityKit</li><li>WidgetKit</li><li>Core Location</li><li>Keychain</li><li>GTFS</li><li>Python</li><li>Valhalla map matching</li></ul>
         </section>
         <section class="case-section" id="planner">
           <div class="case-section-head"><span>03</span><h2>A trip planner that looks at the clock, not just the map.</h2></div>
           <p class="lede">The first version picked a transfer stop before looking at departures, so it often suggested a 20-minute wait. The planner was rebuilt to time real connections.</p>
-          <p>TransitWatch now checks direct routes, single changes at the best transfer points for each pair of lines, and RAPTOR-style rounds of up to three rides with short walks between stops. Live buses are added where they exist. A trip with two changes is only shown when it arrives at least ten minutes earlier, because an extra change costs more than the numbers suggest. The search runs on the device in about 25 ms.</p>
+          <p>TransitWatch now checks direct routes, single changes at the best transfer points for each pair of lines, and RAPTOR-style rounds of up to three rides with short walks between stops. Live buses are added where they exist. A trip with two changes is only shown when it arrives at least ten minutes earlier, because an extra change costs more than the numbers suggest. In Split, the search runs on the device in about 25 ms.</p>
           <div class="decision-grid">
             <div class="decision-card"><span class="mini-label">Routing</span><h3>Timetable first</h3><p>Every option is timed against real departures, so the fastest trip is fastest on the clock, not just on the map.</p></div>
             <div class="decision-card"><span class="mini-label">Comfort</span><h3>Fewer changes</h3><p>Extra transfers must earn their place: a two-change trip has to save ten minutes before it is shown.</p></div>
@@ -74,11 +75,11 @@
           <div class="case-section-head"><span>04</span><h2>The ride continues on the Lock Screen.</h2></div>
           <p class="lede">Most of a bus journey happens with the phone in a pocket. Live Activities keep the important part visible without opening the app.</p>
           <p>Follow a bus and the Lock Screen and Dynamic Island show a small stop map that counts down to it. Once you board, the activity switches to riding mode and tells you when to get off, with alerts only for the stop you chose. At street zoom, each bus is drawn as a small model in Promet’s white and yellow livery, and stops appear as shelters facing the road.</p>
-          <div class="outcome-grid"><div class="outcome-card"><span class="mini-label">Design principle</span><h3>Honest over optimistic</h3><p>The app says when it does not know. A cancelled or untracked bus is labelled, not hidden behind a countdown.</p></div><div class="outcome-card"><span class="mini-label">Current state</span><h3>Active development</h3><p>The planner, Live Activities and ticketing are still being refined on real rides around Split.</p></div></div>
+          <div class="outcome-grid"><div class="outcome-card"><span class="mini-label">Design principle</span><h3>Honest over optimistic</h3><p>The app says when it does not know. A cancelled or untracked bus is labelled, not hidden behind a countdown.</p></div><div class="outcome-card"><span class="mini-label">Current state</span><h3>Getting ready for the App Store</h3><p>The planner and Live Activities are still being refined on real rides while the first public version is prepared.</p></div></div>
         </section>
         <section class="case-section" id="compare">
           <div class="case-section-head"><span>05</span><h2>Same buses, a different first screen.</h2></div>
-          <p class="lede">Promet’s official app is the reference point every rider in Split already knows. TransitWatch uses the same network and fleet data, but starts from a different question: where is my bus right now?</p>
+          <p class="lede">Promet’s official app is the reference point every rider in Split already knows. In Split, TransitWatch uses the same network and fleet data, but starts from a different question: where is my bus right now?</p>
           <p>The official app opens on a grid of menu tiles, and its map shows stops with the line numbers that serve them. TransitWatch opens on the live map itself, with every bus moving along its route, and a tap on a stop lists each departure as live, planned or cancelled with a countdown.</p>
           <div class="compare" aria-label="Official Promet Split app screens next to TransitWatch screens">
             <div class="compare-label">Official Promet Split app</div>
